@@ -1,0 +1,20 @@
+/* SQP 3연·VQ 1연·VQ 2연 사양표. 페이지 레이아웃은 기존 공통 디자인을 사용한다. */
+.catalog-specification { table-layout: fixed; font-size: .8125rem; line-height: 1.45; }
+.catalog-specification thead th { padding: 8px 4px; font-size: .8125rem; }
+.catalog-specification .unit { font-size: .8125rem; }
+.catalog-specification tbody th,
+.catalog-specification tbody td { padding: 0 4px; white-space: nowrap; }
+.catalog-specification th,
+.catalog-specification td,
+.catalog-characteristics th,
+.catalog-characteristics td { border-right: 1px solid var(--line); }
+.catalog-specification .end-column,
+.catalog-characteristics .end-column { border-right: 0; }
+.catalog-specification tbody + tbody tr:first-child > *,
+.catalog-specification .model-start { border-top: 2px solid #c3d5df; }
+.sqp-triple-specification { min-width: 1172px; }
+.vq-single-specification { min-width: 820px; }
+.vq-double-specification { min-width: 1130px; }
+.catalog-characteristics tbody th { white-space: nowrap; }
+.triple-characteristics { min-width: 880px; }
+.vq-double-characteristics { min-width: 650px; }
