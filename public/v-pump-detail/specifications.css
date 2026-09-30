@@ -1,0 +1,8 @@
+/* V-104/108 계열 및 V20/30 사양표에만 적용한다. */
+.v-single-specification { min-width: 980px; }
+.v20-v30-specification { min-width: 1060px; }
+.v-double-specification { min-width: 560px; }
+.v-single-specification tbody tr,
+.v20-v30-specification tbody tr,
+.v-double-specification tbody tr { height: 36px; }
+.v-double-specification .pump-equivalence { display: inline-block; margin-top: 8px; }
