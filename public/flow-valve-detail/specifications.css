@@ -1,0 +1,22 @@
+.qualifier {
+  display: block;
+  margin-top: .4em;
+  font-size: .54em;
+  line-height: 1.45;
+  letter-spacing: -.025em;
+}
+
+.flow-spec {
+  min-width: 540px;
+  font-size: .875rem;
+}
+
+.flow-spec tbody th,
+.flow-spec tbody td {
+  white-space: nowrap;
+}
+
+/* 병합 셀이 이어지는 행도 열 경계를 유지한다. */
+.flow-spec [rowspan] {
+  border-left: 1px solid var(--line);
+}

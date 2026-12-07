@@ -28,10 +28,10 @@
         min-height: 100vh;
         display: grid;
         place-items: center;
-        padding: 24px;
+        padding: clamp(32px, 5vw, 72px) 24px;
       }
 
-      section {
+      main > section {
         width: min(1280px, 100%);
       }
 
@@ -48,6 +48,46 @@
         font-size: 15px;
       }
 
+      .category-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .category-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        padding: 8px 14px;
+        border: 1px solid #bdd4e1;
+        border-radius: 4px;
+        background: #f3f8fb;
+        color: #174e70;
+        font-size: .9375rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .category-links a:hover,
+      .category-links a:focus-visible {
+        background: #e0eff7;
+        border-color: #075a9a;
+      }
+
+      .product-category {
+        margin-top: clamp(32px, 5vw, 64px);
+      }
+
+      .product-category h2 {
+        margin: 0 0 18px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid #075a9a;
+        color: #173550;
+        font-size: clamp(22px, 2.4vw, 30px);
+        line-height: 1.3;
+        scroll-margin-top: 24px;
+      }
+
       .product-list {
         display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -57,7 +97,7 @@
         list-style: none;
       }
 
-      a {
+      .product-list a {
         min-height: 160px;
         height: 100%;
         display: grid;
@@ -80,26 +120,28 @@
           box-shadow 0.2s;
       }
 
-      a span {
+      .product-list a span {
         font-size: 14px;
         font-weight: 500;
         letter-spacing: 0.02em;
       }
 
-      a strong {
+      .valve-card { text-align: center; word-break: keep-all; }
+
+      .product-list a strong {
         font-size: clamp(24px, 4vw, 34px);
         font-weight: 700;
         text-align: center;
       }
 
       @media (prefers-reduced-motion: reduce) {
-        a {
+        .product-list a {
           transition: none;
         }
       }
 
-      a:hover,
-      a:focus-visible {
+      .product-list a:hover,
+      .product-list a:focus-visible {
         transform: translateY(-4px);
         border-color: #075a9a;
         background: #075a9a;
@@ -123,7 +165,7 @@
           grid-template-columns: 1fr;
         }
 
-        a {
+        .product-list a {
           min-height: 100px;
         }
       }
@@ -134,7 +176,15 @@
       <section aria-labelledby="page-title">
         <h1 id="page-title">제품별 상세페이지 리스트</h1>
         <p>상세페이지를 확인할 제품을 선택하세요</p>
-        <nav aria-label="제품별 상세페이지 목록">
+        <nav class="category-links" aria-label="제품 분류 바로가기">
+          <a href="#pumps">펌프</a>
+          <a href="#pressure-valves">압력제어밸브</a>
+          <a href="#flow-valves">유량제어밸브</a>
+          <a href="#directional-valves">방향전환밸브</a>
+        </nav>
+
+        <section class="product-category" aria-labelledby="pumps">
+          <h2 id="pumps" tabindex="-1">펌프</h2>
           <ul class="product-list">
             <li>
               <a href="./pv-v1.html"
@@ -169,7 +219,142 @@
               <a href="./v20-v30.html"><span>제품 10 · 정용량형 베인펌프</span><strong>V20/30 Series</strong></a>
             </li>
           </ul>
-        </nav>
+        </section>
+
+        <section class="product-category" aria-labelledby="pressure-valves">
+          <h2 id="pressure-valves" tabindex="-1">압력제어밸브</h2>
+          <ul class="product-list">
+            <li>
+              <a href="./tcg20.html"><span>제품 11 · 릴리프밸브</span><strong>TCG20 Series</strong></a>
+            </li>
+            <li>
+              <a href="./tcg50-80.html"><span>제품 12 · 전자다단제어 릴리프밸브</span><strong>TCG50~80 Series</strong></a>
+            </li>
+            <li>
+              <a href="./cg-ct-cf.html"><span>제품 13 · 릴리프밸브</span><strong>CG / CT / CF<br>Series</strong></a>
+            </li>
+            <li>
+              <a href="./cgl.html"><span>제품 14 · 저압용 압력조정밸브</span><strong>CGL Series</strong></a>
+            </li>
+            <li>
+              <a href="./c-175.html"><span>제품 15 · 직동형 릴리프밸브</span><strong>C-175 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./cgr-02.html"><span>제품 16 · 원격조정 릴리프밸브</span><strong>CGR-02 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./tgmcr-3.html"><span>제품 17 · 집적형 원격조작 릴리프밸브</span><strong>TGMCR-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./tgmsl-3.html"><span>제품 18 · 집적형 벤트 언로드 충격방지밸브</span><strong>TGMSL-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./urg.html"><span>제품 19 · 언로드 릴리프 밸브</span><strong>URG Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./rg-3f.html"><span>제품 20 · 직동형 압력조정밸브(가스켓취부형)</span><strong>RG-3F Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./rg-rt-rf.html"><span>제품 21 · 직동형 압력조정밸브(시퀀스밸브, 카운터밸런스밸브, 릴리프밸브, 언로딩밸브)</span><strong>R(C)G, R(C)T, RF Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./xg1.html"><span>제품 22 · 직동형 감압밸브(가스켓취부형)</span><strong>XG1 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./xg-xt-xf-xgl-xtl.html"><span>제품 23 · 감압밸브(체크밸브내장)</span><strong>X(C)G, X(C)T, XF, XGL, XTL Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./blg.html"><span>제품 24 · 밸런스밸브(릴리프 감압밸브)</span><strong>BLG Series</strong></a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="product-category" aria-labelledby="flow-valves">
+          <h2 id="flow-valves" tabindex="-1">유량제어밸브</h2>
+          <ul class="product-list">
+            <li>
+              <a class="valve-card" href="./fn-1.html"><span>제품 25 · 1방향 교축밸브(나사접속형)</span><strong>FN[1] Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./fn-1g.html"><span>제품 26 · 1방향 교축밸브(가스켓취부형)</span><strong>FN[1]G Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./tfn-cg.html"><span>제품 27 · 1방향 교축밸브</span><strong>TFN[C]G Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./lfcg.html"><span>제품 28 · 온도보상형 유량조정밸브(체크밸브내장)</span><strong>LFCG Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./fcg-02-03.html"><span>제품 29 · 온도보상형 유량조정밸브(체크밸브 부착형 포함)</span><strong>F[C]G02/03 Series</strong></a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="product-category" aria-labelledby="directional-valves">
+          <h2 id="directional-valves" tabindex="-1">방향전환밸브</h2>
+          <ul class="product-list">
+            <li>
+              <a class="valve-card" href="./dg4m4.html"><span>제품 30 · 초소형 전자절환밸브</span><strong>DG4M4 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4v-3.html"><span>제품 31 · 소형 전자절환밸브</span><strong>DG4V-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4sm-3.html"><span>제품 32 · 미니와트 소형 전자절환밸브</span><strong>DG4SM-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4vc-3.html"><span>제품 33 · 미소전류제어 소형 전자절환밸브</span><strong>DG4VC-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4vl-3.html"><span>제품 34 · 소전력유지 소형 전자절환밸브</span><strong>DG4VL-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4vs-3.html"><span>제품 35 · 충격방지 소형 전자절환밸브</span><strong>DG4VS-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./com.html"><span>제품 36 · 콤니카밸브</span><strong>COM Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4v-5.html"><span>제품 37 · 전자절환밸브</span><strong>DG4V-5, 40 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4vc-5.html"><span>제품 38 · 미소전류제어 전자절환밸브</span><strong>DG4VC-5 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4vl-5.html"><span>제품 39 · 소전력유지 전자절환밸브</span><strong>DG4VL-5 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg4vs-5.html"><span>제품 40 · 충격방지 전자절환밸브</span><strong>DG4VS-5 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg5v-7-h8.html"><span>제품 41 · 전자 파이로트 절환밸브</span><strong>DG5V-7 / DG5V-H8 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg5s-10.html"><span>제품 42 · 전자 파이로트 절환밸브</span><strong>DG5S-10 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg3v-7-h8.html"><span>제품 43 · 파이로트 절환밸브</span><strong>DG3V-7 / DG3V-H8 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg3s-10.html"><span>제품 44 · 파이로트 절환밸브</span><strong>DG3S-10 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./c-552-572.html"><span>제품 45 · 기계/수동조작 절환밸브</span><strong>C-552 / C-572 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg-t-m2.html"><span>제품 46 · 기계/수동조작 절환밸브</span><strong>DG/T*M2 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg20s-3.html"><span>제품 47 · 기계조작 절환밸브</span><strong>DG20S-3 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg2s2-dg2s4-01.html"><span>제품 48 · 기계조작 절환밸브</span><strong>DG2S2-01 / DG2S4-01 Series</strong></a>
+            </li>
+            <li>
+              <a class="valve-card" href="./dg17v.html"><span>제품 49 · 수동조작 절환밸브</span><strong>DG17V Series</strong></a>
+            </li>
+          </ul>
+        </section>
       </section>
     </main>
   </body>
