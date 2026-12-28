@@ -1,0 +1,29 @@
+.qualifier {
+  display: block;
+  margin-top: .4em;
+  font-size: .54em;
+  line-height: 1.45;
+  letter-spacing: -.025em;
+}
+
+.main-specification h3 {
+  margin-bottom: 12px;
+  color: #244e68;
+  font-size: 1rem;
+}
+
+.valve-spec {
+  font-size: .875rem;
+}
+
+.valve-spec thead th {
+  min-width: 5.5rem;
+}
+
+.valve-spec tbody th {
+  white-space: nowrap;
+}
+
+.valve-spec td {
+  word-break: keep-all;
+}
