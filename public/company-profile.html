@@ -1,0 +1,2163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <title>한국도키멕주식회사 | 회사소개서</title>
+  <style id="common">/* © 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+PREAMBLE The goals of the Open Font License (OFL) are to stimulate
+worldwide development of collaborative font projects, to support the font
+creation efforts of academic and linguistic communities, and to provide
+a free and open framework in which fonts may be shared and improved in
+partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves.
+The fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works.  The fonts and derivatives,
+however, cannot be released under any other type of license.  The
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
+
+
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such.
+This may include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components
+as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting ? in part or in whole ?
+any of the components of the Original Version, by changing formats or
+by porting the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical writer
+or other person who contributed to the Font Software.
+
+
+PERMISSION & CONDITIONS
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,in
+   Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+   redistributed and/or sold with any software, provided that each copy
+   contains the above copyright notice and this license. These can be
+   included either as stand-alone text files, human-readable headers or
+   in the appropriate machine-readable metadata fields within text or
+   binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+   Name(s) unless explicit written permission is granted by the
+   corresponding Copyright Holder. This restriction only applies to the
+   primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+   Software shall not be used to promote, endorse or advertise any
+   Modified Version, except to acknowledge the contribution(s) of the
+   Copyright Holder(s) and the Author(s) or with their explicit written
+   permission.
+
+5) The Font Software, modified or unmodified, in part or in whole, must
+   be distributed entirely under this license, and must not be distributed
+   under any other license. The requirement for fonts to remain under
+   this license does not apply to any document created using the Font
+   Software.
+
+
+
+TERMINATION
+This license becomes null and void if any of the above conditions are not met.
+
+
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.  IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER
+DEALINGS IN THE FONT SOFTWARE.
+
+ */
+@font-face{font-family:Profile;src:url(./company-profile/profile.woff2) format('woff2');font-weight:100 900;font-display:block}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050e1c;font:15px Profile,'Malgun Gothic',sans-serif;color:#122742}
+body{--bar:64px;--blue:#1165db;--line:#dce3ed;--ink:#10253e;--dull:#65758c}
+button,input,textarea,select{color:inherit;font:inherit}
+button,#back{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:none;cursor:pointer;white-space:nowrap;border-radius:7px;font-weight:550;transition:background .16s,color .16s,box-shadow .16s;padding:9px 13px}
+button:hover{background:#e8eff9;color:#06479b}button:disabled{opacity:.33;cursor:default}button:focus-visible,#back:focus-visible,[tabindex]:focus-visible{outline:3px solid #65baff;outline-offset:-3px}
+button svg,#back svg{width:20px;height:20px;flex:none}
+button.primary{color:white;background:#1164d4}button.primary:hover{background:#094da9}
+#shell{display:grid;height:100%;grid-template-rows:minmax(0,1fr) var(--bar)}
+#stage{display:flex;align-items:center;justify-content:center;overflow:hidden;min-width:0;min-height:0;position:relative;touch-action:pan-y pinch-zoom}
+#frame{position:relative;flex:none;overflow:hidden;isolation:isolate}
+.board{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;overflow:hidden;text-rendering:geometricPrecision;isolation:isolate;background:white}
+.obj{position:absolute;margin:0;overflow:hidden}
+.obj.t{display:flex;justify-content:center;align-items:stretch;flex-direction:column;letter-spacing:-.033em;word-break:keep-all;overflow-wrap:anywhere;white-space:pre-wrap}
+.obj.t span{display:block;flex:none;width:100%}
+.obj.i img{display:block;user-select:none;-webkit-user-drag:none;width:100%;height:100%;pointer-events:none}
+.obj.i.white{filter:grayscale(1) invert(1) contrast(3.8);mix-blend-mode:screen}
+.obj.i.steel{background:#247bdd}.obj.i.steel img{filter:grayscale(1) brightness(1.19) contrast(1.04);mix-blend-mode:luminosity}
+.obj.i.tint{background:#1464ab}.obj.i.tint img{filter:grayscale(.65) contrast(1.1);mix-blend-mode:luminosity}
+.obj.i.paper{filter:drop-shadow(1px 5px 9px #162b442e)}
+.obj.art{pointer-events:none}
+.art.cover{background:linear-gradient(90deg,#03162ff5 0%,#031933eb 22%,#05214ab3 43%,#06377430 67%,#00245010),linear-gradient(0deg,#001127de,transparent 33%,transparent 75%,#00122980)}
+.art.closing{background:linear-gradient(90deg,#03162ff5,#062348d9 45%,#05285855),linear-gradient(0deg,#021124ed,transparent)}
+.art.chapter{background:linear-gradient(93deg,#031831 0%,#031831 27%,#031b36d4 42%,#032e5925 90%),linear-gradient(0deg,#031427ed,transparent 42%)}
+.art.column{background:linear-gradient(128deg,#05255080,#06478d33 47%,#0964c838),linear-gradient(0deg,#05213df5 0%,#001b4466 60%,#06224677)}
+.art svg{width:100%;height:100%;transform:translate(-15px,12px) scale(.84);transform-origin:1132px 446px}.spin{transform-origin:1132px 446px;animation:rotate 120s linear infinite}
+@keyframes rotate{to{transform:rotate(360deg)}}
+#frame.run .obj.t{animation:reveal .42s cubic-bezier(.16,.8,.3,1) both}
+#frame.run .obj.i{animation:appear .35s ease-out both}
+#frame.run .art{animation:appear .25s ease-out both}
+@keyframes appear{from{opacity:.6}}
+@keyframes reveal{from{opacity:0;translate:0 13px}to{translate:none}}
+.go{cursor:pointer}.go:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.zoomable{cursor:zoom-in}.zoomable:hover{outline:3px solid #2987e988;outline-offset:-3px}
+#nav{background:#0b192b;display:grid;align-items:center;padding:0 clamp(10px,2vw,42px);grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);color:#e9f1ff;position:relative;z-index:5;border-top:1px solid #ffffff16;font-size:14px}
+#nav>*{min-width:0;display:flex;gap:5px;align-items:center}
+#nav .tools{justify-content:flex-end}
+#back{color:inherit;text-decoration:none;background:#1a304b}
+#nav button,#back{height:39px;letter-spacing:-.02em}
+#nav button:not(.primary):hover,#back:hover{background:#233954;color:white}
+#nav .primary{padding:0 18px;margin-left:6px}
+#nav .divider{height:17px;width:1px;background:#34465b;margin:0 11px;flex:none}
+#here{color:#adbed3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+#nav .pg{font-variant-numeric:tabular-nums;min-width:102px;gap:11px;color:#9aaec8;font-size:15px}
+#nav .pg strong{color:white;font-weight:740}
+#nav .pg i{color:#5c728e;font-style:normal}
+#nav #meter{position:absolute;left:0;top:-2px;height:3px;background:#ffffff12;width:100%}
+#meter b{display:block;height:100%;background:#46caff;transition:width .3s}
+.showing #shell{display:block}.showing #stage{width:100%;height:100%}
+.showing #nav{position:fixed;left:0;right:0;bottom:0;height:var(--bar);transition:transform .24s;transform:translateY(105%);background:#061831eb;backdrop-filter:blur(10px)}
+.showing.controls #nav,.showing #nav:focus-within{transform:none}
+.showing #stage{cursor:default}
+#pane{position:fixed;inset:0;background:#f2f5f9;z-index:20;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+#pane header{padding:14px 3%;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:15px}
+#pane strong{font-size:20px;letter-spacing:-.05em}
+#find{min-width:0;flex:1;max-width:450px;background:#f0f4fa;border:1px solid #d1dbeb;padding:10px 16px;border-radius:8px;margin-left:auto}
+#tiles{overflow:auto;padding:24px 3% 70px;display:grid;gap:28px 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,285px),1fr));align-content:start}
+.tile{display:block;text-align:left;padding:0;min-width:0;border-radius:3px;overflow:visible}
+.mini{display:block;position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:white;border-radius:4px;pointer-events:none;box-shadow:0 2px 8px #0002}
+.mini .board{pointer-events:none}
+.tile.active .mini,.tile:hover .mini{outline:3px solid var(--blue)}
+.tile label{display:block;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;cursor:pointer;font-size:14px;padding-top:9px}
+.tile label b{color:#095cc9;margin-right:9px}
+#zoom{position:fixed;z-index:30;inset:0;background:#020a16ed;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;color:white;overflow:hidden}
+#zoom .light{display:grid;width:100%;height:100%;place-items:center;overflow:hidden;touch-action:none}
+#zoom img{max-width:92vw;max-height:84vh;cursor:grab;user-select:none;-webkit-user-drag:none;background:white}
+#zoom footer{padding:14px;display:flex;gap:10px;align-items:center}
+#zoom button:hover{color:white;background:#2e4362}
+#zoom footer span{max-width:40vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:14px}
+#message{position:fixed;z-index:50;bottom:82px;left:50%;transform:translateX(-50%);background:#132945f5;color:white;padding:11px 20px;border-radius:8px;box-shadow:0 8px 25px #04102836;pointer-events:none;max-width:94vw}
+@media(max-width:1050px){#nav .tools button:not(.primary) span,#here,#nav .divider{display:none}#nav button,#back{padding:8px}}
+@media(max-width:740px){body{--bar:53px}#nav{padding:0 7px;display:flex;justify-content:space-between}#nav .tools{gap:1px}#nav button span{display:none}#nav .pg{gap:6px;font-size:13px;min-width:62px;padding:2px}#nav .primary{padding:7px;margin:0}#nav>*{gap:1px}#pane strong{font-size:16px}#pane header{gap:9px;padding:9px}#pane header button{padding:6px}}
+@media(max-width:370px){#nav button,#back{padding:5px}#back{gap:4px}#nav .pg{min-width:56px}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<script type="application/json" id="profile">
+{
+  "pages": [
+    {"id":1,"name":"표지","bg":"#051a34","items":[
+      {"k":"i","x":0,"y":0,"w":1600,"h":900,"src":"42-47","fit":"cover","effect":"steel","decor":true,"alt":"대구공장 정밀 가공 설비"},
+      {"k":"art","x":0,"y":0,"w":1600,"h":900,"style":"cover"},
+      {"k":"i","x":94,"y":75,"w":230,"h":49.91,"src":"logo","fit":"contain","effect":"white","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":960,"y":70,"w":542,"h":53,"t":"COMPANY PROFILE    /    2026","z":22,"b":600,"c":"#ffffff","ls":3,"align":"right"},
+      {"k":"r","x":98,"y":265,"w":68,"h":6,"c":"#54dcff"},
+      {"k":"t","x":89,"y":306,"w":1060,"h":145,"t":"한국도키멕","z":124,"b":850,"c":"#ffffff","ls":-7},
+      {"k":"t","x":89,"y":451,"w":1030,"h":143,"t":"회사소개서","z":114,"b":350,"c":"#ffffff","ls":-7},
+      {"k":"t","x":97,"y":644,"w":940,"h":65,"t":"Creating The New World","z":36,"b":450,"c":"#b4dbfd","ls":0.5},
+      {"k":"r","x":96,"y":789,"w":1406,"h":1,"c":"#ffffff50"},
+      {"k":"t","x":96,"y":811,"w":750,"h":42,"t":"한국도키멕주식회사","z":23,"b":650,"c":"#ffffff"},
+      {"k":"t","x":955,"y":811,"w":547,"h":42,"t":"www.tokimec.co.kr","z":23,"b":550,"c":"#ffffff","align":"right","url":"https://www.tokimec.co.kr","ls":1}
+    ]},
+    {"id":2,"name":"목차","bg":"#ffffff","items":[
+      {"k":"i","x":0,"y":0,"w":538,"h":900,"src":"14f","fit":"cover","effect":"tint","decor":true},
+      {"k":"art","x":0,"y":0,"w":538,"h":900,"style":"column"},
+      {"k":"i","x":74,"y":68,"w":179,"h":38.84,"src":"logo","fit":"contain","effect":"white","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":68,"y":282,"w":414,"h":116,"t":"목차","z":87,"b":800,"c":"#ffffff","main":true},
+      {"k":"t","x":75,"y":413,"w":407,"h":46,"t":"CONTENTS","z":24,"b":650,"c":"#54dcff","ls":5},
+      {"k":"t","x":74,"y":679,"w":435,"h":144,"t":"고객과 함께 성장하는 기업,\n한국도키멕주식회사입니다.","z":29,"b":530,"c":"#ffffff","lh":1.62},
+      {"k":"r","x":615,"y":65,"w":898,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":615,"y":86,"w":78,"h":64,"t":"01","z":33,"b":750,"c":"#075ccf","jump":3},
+      {"k":"t","x":695,"y":84,"w":718,"h":65,"t":"회사 소개","z":38,"b":750,"c":"#0b2341","jump":3},
+      {"k":"t","x":1431,"y":81,"w":68,"h":64,"t":"→","z":37,"b":500,"c":"#075ccf","jump":3,"align":"right"},
+      {"k":"t","x":697,"y":156,"w":263,"h":42,"t":"연혁","z":23,"b":520,"c":"#31465e","jump":4},
+      {"k":"t","x":969,"y":156,"w":263,"h":42,"t":"회사 개요","z":23,"b":520,"c":"#31465e","jump":7},
+      {"k":"t","x":1241,"y":156,"w":263,"h":42,"t":"사업 분야와 파트너","z":23,"b":520,"c":"#31465e","jump":8},
+      {"k":"t","x":697,"y":200,"w":263,"h":42,"t":"사업장","z":23,"b":520,"c":"#31465e","jump":9},
+      {"k":"t","x":969,"y":200,"w":263,"h":42,"t":"조직도","z":23,"b":520,"c":"#31465e","jump":10},
+      {"k":"r","x":615,"y":267,"w":898,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":615,"y":288,"w":78,"h":64,"t":"02","z":33,"b":750,"c":"#075ccf","jump":11},
+      {"k":"t","x":695,"y":286,"w":718,"h":65,"t":"대구공장","z":38,"b":750,"c":"#0b2341","jump":11},
+      {"k":"t","x":1431,"y":283,"w":68,"h":64,"t":"→","z":37,"b":500,"c":"#075ccf","jump":11,"align":"right"},
+      {"k":"t","x":697,"y":358,"w":263,"h":42,"t":"공장 개요와 주요 시설","z":23,"b":520,"c":"#31465e","jump":12},
+      {"k":"r","x":615,"y":420,"w":898,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":615,"y":441,"w":78,"h":64,"t":"03","z":33,"b":750,"c":"#075ccf","jump":13},
+      {"k":"t","x":695,"y":439,"w":718,"h":65,"t":"주요 생산품과 보유 설비","z":38,"b":750,"c":"#0b2341","jump":13},
+      {"k":"t","x":1431,"y":436,"w":68,"h":64,"t":"→","z":37,"b":500,"c":"#075ccf","jump":13,"align":"right"},
+      {"k":"t","x":697,"y":511,"w":263,"h":42,"t":"유압밸브·펌프·유니트","z":23,"b":520,"c":"#31465e","jump":14},
+      {"k":"t","x":969,"y":511,"w":263,"h":42,"t":"매니폴드 블록","z":23,"b":520,"c":"#31465e","jump":15},
+      {"k":"t","x":1241,"y":511,"w":263,"h":42,"t":"서보제어시스템","z":23,"b":520,"c":"#31465e","jump":17},
+      {"k":"t","x":697,"y":555,"w":263,"h":42,"t":"실린더","z":23,"b":520,"c":"#31465e","jump":19},
+      {"k":"t","x":969,"y":555,"w":263,"h":42,"t":"플랜트","z":23,"b":520,"c":"#31465e","jump":20},
+      {"k":"t","x":1241,"y":555,"w":263,"h":42,"t":"FA 자동화","z":23,"b":520,"c":"#31465e","jump":23},
+      {"k":"t","x":697,"y":599,"w":263,"h":42,"t":"인덱스 팩","z":23,"b":520,"c":"#31465e","jump":27},
+      {"k":"t","x":969,"y":599,"w":263,"h":42,"t":"전자식 수평 제어 밸브","z":23,"b":520,"c":"#31465e","jump":28},
+      {"k":"t","x":1241,"y":599,"w":263,"h":42,"t":"사이드 스러스터","z":23,"b":520,"c":"#31465e","jump":30},
+      {"k":"t","x":697,"y":643,"w":263,"h":42,"t":"ESR","z":23,"b":520,"c":"#31465e","jump":32},
+      {"k":"t","x":969,"y":643,"w":263,"h":42,"t":"소각로 설비","z":23,"b":520,"c":"#31465e","jump":34},
+      {"k":"t","x":1241,"y":643,"w":263,"h":42,"t":"컨트롤 콘솔 시스템","z":23,"b":520,"c":"#31465e","jump":36},
+      {"k":"t","x":697,"y":687,"w":263,"h":42,"t":"MHP","z":23,"b":520,"c":"#31465e","jump":38},
+      {"k":"t","x":969,"y":687,"w":263,"h":42,"t":"초음파 유량계","z":23,"b":520,"c":"#31465e","jump":40},
+      {"k":"t","x":1241,"y":687,"w":263,"h":42,"t":"보유 설비","z":23,"b":520,"c":"#31465e","jump":42},
+      {"k":"r","x":615,"y":752,"w":898,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":615,"y":773,"w":78,"h":64,"t":"04","z":33,"b":750,"c":"#075ccf","jump":45},
+      {"k":"t","x":695,"y":771,"w":718,"h":65,"t":"인증서 및 수상 내역","z":38,"b":750,"c":"#0b2341","jump":45},
+      {"k":"t","x":1431,"y":768,"w":68,"h":64,"t":"→","z":37,"b":500,"c":"#075ccf","jump":45,"align":"right"},
+      {"k":"t","x":697,"y":843,"w":263,"h":42,"t":"특허","z":23,"b":520,"c":"#31465e","jump":46},
+      {"k":"t","x":969,"y":843,"w":263,"h":42,"t":"인증서","z":23,"b":520,"c":"#31465e","jump":47},
+      {"k":"t","x":1241,"y":843,"w":263,"h":42,"t":"수상 내역","z":23,"b":520,"c":"#31465e","jump":48}
+    ]},
+    {"id":3,"name":"회사 소개","bg":"#051a34","items":[
+      {"k":"i","x":420,"y":0,"w":1180,"h":900,"src":"building","fit":"cover","effect":"tint","decor":true},
+      {"k":"art","x":0,"y":0,"w":1600,"h":900,"style":"chapter"},
+      {"k":"i","x":88,"y":65,"w":198,"h":42.97,"src":"logo","fit":"contain","effect":"white","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":88,"y":227,"w":880,"h":54,"t":"SECTION    /    01","z":24,"b":700,"c":"#54dcff","ls":3},
+      {"k":"t","x":82,"y":303,"w":1230,"h":145,"t":"회사 소개","z":95,"b":800,"c":"#ffffff","main":true},
+      {"k":"r","x":90,"y":525,"w":640,"h":1,"c":"#ffffff77"},
+      {"k":"t","x":90,"y":546,"w":310,"h":52,"t":"연혁","z":29,"b":550,"c":"#ffffff","jump":4},
+      {"k":"t","x":445,"y":546,"w":310,"h":52,"t":"회사 개요","z":29,"b":550,"c":"#ffffff","jump":7},
+      {"k":"t","x":90,"y":606,"w":310,"h":52,"t":"사업 분야와 파트너","z":29,"b":550,"c":"#ffffff","jump":8},
+      {"k":"t","x":445,"y":606,"w":310,"h":52,"t":"사업장 안내","z":29,"b":550,"c":"#ffffff","jump":9},
+      {"k":"t","x":90,"y":666,"w":310,"h":52,"t":"조직도","z":29,"b":550,"c":"#ffffff","jump":10},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#ffffff55"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#bfd1e6"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"01     /     회사 소개","z":18,"b":550,"c":"#bfd1e6","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#ffffff","align":"right","auto":"number"}
+    ]},
+    {"id":4,"name":"주요 연혁","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"01  /  COMPANY HISTORY","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"주요 연혁","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"회사 소개","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":199,"w":516,"h":589,"src":"4-3","fit":"cover","effect":"tint","decor":true,"px":66},
+      {"k":"art","x":86,"y":199,"w":516,"h":589,"style":"column"},
+      {"k":"t","x":120,"y":231,"w":455,"h":70,"t":"1998 – 2010","z":53,"b":750,"c":"#ffffff"},
+      {"k":"t","x":120,"y":601,"w":444,"h":143,"t":"창립에서 국산화,\n해외 생산까지","z":38,"b":720,"c":"#ffffff","lh":1.45},
+      {"k":"r","x":682,"y":242.14,"w":2,"h":505.71,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":235.14,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":200,"w":126,"h":84.29,"t":"1998","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":201,"w":646,"h":82.29,"t":"한국도키멕유압㈜ 창립","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":284.29,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":319.43,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":284.29,"w":126,"h":84.29,"t":"1999","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":285.29,"w":646,"h":82.29,"t":"서울·부산 지점 개소\nCASAPPA·WALVOIL과 대리점 계약 체결","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":368.57,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":403.71,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":368.57,"w":126,"h":84.29,"t":"2001","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":369.57,"w":646,"h":82.29,"t":"평택공장 준공 및 국산화 개시\nITAL GROUP과 대리점 계약 체결","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":452.86,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":488,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":452.86,"w":126,"h":84.29,"t":"2003","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":453.86,"w":646,"h":82.29,"t":"기술연구소 설립, 공압기기 사업 및 국산화 시작\nISO 9001 품질인증 획득","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":537.14,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":572.29,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":537.14,"w":126,"h":84.29,"t":"2006","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":538.14,"w":646,"h":82.29,"t":"중국공장 준공 및 중국 수출 개시\n백만불 수출의 탑 수상","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":621.43,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":656.57,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":621.43,"w":126,"h":84.29,"t":"2008","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":622.43,"w":646,"h":82.29,"t":"과학의 날 국무총리 표창 수상","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":705.71,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":740.86,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":705.71,"w":126,"h":84.29,"t":"2010","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":706.71,"w":646,"h":82.29,"t":"대구공장 준공","z":24,"b":550,"c":"#0b2341","lh":1.34}
+    ]},
+    {"id":5,"name":"주요 연혁","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"01  /  COMPANY HISTORY","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"주요 연혁","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"회사 소개","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":199,"w":516,"h":589,"src":"14c","fit":"cover","effect":"tint","decor":true,"px":66},
+      {"k":"art","x":86,"y":199,"w":516,"h":589,"style":"column"},
+      {"k":"t","x":120,"y":231,"w":455,"h":70,"t":"2011 – 2023","z":53,"b":750,"c":"#ffffff"},
+      {"k":"t","x":120,"y":601,"w":444,"h":143,"t":"일본 수출과\n생산 기반 확대","z":38,"b":720,"c":"#ffffff","lh":1.45},
+      {"k":"r","x":682,"y":232.78,"w":2,"h":524.44,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":225.78,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":200,"w":126,"h":65.56,"t":"2011","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":201,"w":646,"h":63.56,"t":"국가생산성대상 지식경제부장관 표창\n생산성 향상 우수기업 선정","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":265.56,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":291.33,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":265.56,"w":126,"h":65.56,"t":"2012","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":266.56,"w":646,"h":63.56,"t":"대한민국 일하기 좋은 100대 기업 선정","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":331.11,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":356.89,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":331.11,"w":126,"h":65.56,"t":"2013","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":332.11,"w":646,"h":63.56,"t":"한국도키멕주식회사로 사명 변경, 일본 수출 개시","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":396.67,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":422.44,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":396.67,"w":126,"h":65.56,"t":"2014","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":397.67,"w":646,"h":63.56,"t":"국가생산성대상 산업포장 수훈\n신성장 경영대상 특별상 수상","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":462.22,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":488,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":462.22,"w":126,"h":65.56,"t":"2015","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":463.22,"w":646,"h":63.56,"t":"에너지절약전문기업(ESCO) 선정","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":527.78,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":553.56,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":527.78,"w":126,"h":65.56,"t":"2017","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":528.78,"w":646,"h":63.56,"t":"고용친화 대표기업 선정","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":593.33,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":619.11,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":593.33,"w":126,"h":65.56,"t":"2018","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":594.33,"w":646,"h":63.56,"t":"신 대구공장 준공","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":658.89,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":684.67,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":658.89,"w":126,"h":65.56,"t":"2021","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":659.89,"w":646,"h":63.56,"t":"소재·부품·장비 전문기업 선정","z":24,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":724.44,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":750.22,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":724.44,"w":126,"h":65.56,"t":"2023","z":34,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":725.44,"w":646,"h":63.56,"t":"고용노동부 청년친화 강소기업 4년 연속 선정","z":24,"b":550,"c":"#0b2341","lh":1.34}
+    ]},
+    {"id":6,"name":"주요 연혁","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"01  /  COMPANY HISTORY","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"주요 연혁","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"회사 소개","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":199,"w":516,"h":589,"src":"43-45","fit":"cover","effect":"tint","decor":true,"px":66},
+      {"k":"art","x":86,"y":199,"w":516,"h":589,"style":"column"},
+      {"k":"t","x":120,"y":231,"w":455,"h":70,"t":"2024 – 2026","z":53,"b":750,"c":"#ffffff"},
+      {"k":"t","x":120,"y":601,"w":444,"h":143,"t":"기술 혁신과\nESG 경영","z":38,"b":720,"c":"#ffffff","lh":1.45},
+      {"k":"r","x":682,"y":298.33,"w":2,"h":393.33,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":291.33,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":200,"w":126,"h":196.67,"t":"2024","z":38,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":201,"w":646,"h":194.67,"t":"중소기업 기술경영혁신대전\n국무총리 표창 수상","z":31,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":396.67,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":488,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":396.67,"w":126,"h":196.67,"t":"2025","z":38,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":397.67,"w":646,"h":194.67,"t":"ESG 우수 중소기업 선정","z":31,"b":550,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":717,"y":593.33,"w":797,"h":1,"c":"#dae4ee"},
+      {"k":"r","x":675,"y":684.67,"w":15,"h":15,"c":"#075ccf","radius":10},
+      {"k":"t","x":716,"y":593.33,"w":126,"h":196.67,"t":"2026","z":38,"b":770,"c":"#075ccf"},
+      {"k":"t","x":866,"y":594.33,"w":646,"h":194.67,"t":"건설업 등록(기계설비)\n기술개발인의 날 우수연구자상 수상","z":31,"b":550,"c":"#0b2341","lh":1.34}
+    ]},
+    {"id":7,"name":"한국도키멕주식회사","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"01  /  COMPANY OVERVIEW","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"한국도키멕주식회사","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"회사 소개","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":205,"w":638,"h":259,"src":"4-3","fit":"cover"},
+      {"k":"t","x":86,"y":491,"w":640,"h":64,"t":"유공압 부품의 국산화와 수출","z":39,"b":770,"c":"#075ccf"},
+      {"k":"t","x":86,"y":565,"w":638,"h":220,"t":"유공압 밸브 수입·유통으로 출발해 기술 도입과 공동 개발로 고기능 밸브를 국산화했습니다.\n\n국내 유공압 시장 규모를 약 5,000억 원으로 보고, 인덱스 팩과 로봇·제어·실린더 등으로 사업을 넓혀 매출 2,500억 원을 목표로 합니다.","z":25,"b":470,"c":"#31465e","lh":1.46},
+      {"k":"r","x":793,"y":205,"w":721,"h":2,"c":"#0b2341"},
+      {"k":"t","x":796,"y":205,"w":145,"h":87,"t":"설립일","z":24,"b":710,"c":"#075ccf"},
+      {"k":"t","x":947,"y":205,"w":565,"h":87,"t":"1998년 12월 8일","z":26,"b":550,"c":"#0b2341"},
+      {"k":"r","x":793,"y":292,"w":721,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":796,"y":292,"w":145,"h":87,"t":"대표이사","z":24,"b":710,"c":"#075ccf"},
+      {"k":"t","x":947,"y":292,"w":565,"h":87,"t":"조홍래","z":26,"b":550,"c":"#0b2341"},
+      {"k":"r","x":793,"y":379,"w":721,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":796,"y":379,"w":145,"h":128,"t":"주요 사업","z":24,"b":710,"c":"#075ccf"},
+      {"k":"t","x":947,"y":379,"w":565,"h":128,"t":"유압, 서보제어시스템, 실린더, 플랜트,\n공압, 메카트로닉스, FA 자동화, 측정시스템","z":26,"b":550,"c":"#0b2341"},
+      {"k":"r","x":793,"y":507,"w":721,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":796,"y":507,"w":145,"h":119,"t":"본사","z":24,"b":710,"c":"#075ccf"},
+      {"k":"t","x":947,"y":507,"w":565,"h":119,"t":"서울특별시 영등포구 선유로 70\n우리벤처타운 803호","z":26,"b":550,"c":"#0b2341"},
+      {"k":"r","x":793,"y":626,"w":721,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":796,"y":626,"w":145,"h":84,"t":"대표번호","z":24,"b":710,"c":"#075ccf"},
+      {"k":"t","x":947,"y":626,"w":565,"h":84,"t":"070-7123-4624","z":26,"b":550,"c":"#0b2341"},
+      {"k":"r","x":793,"y":710,"w":721,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":796,"y":710,"w":145,"h":84,"t":"홈페이지","z":24,"b":710,"c":"#075ccf"},
+      {"k":"t","x":947,"y":710,"w":565,"h":84,"t":"www.tokimec.co.kr","z":26,"b":550,"c":"#0b2341","url":"https://www.tokimec.co.kr"}
+    ]},
+    {"id":8,"name":"사업 분야와 파트너","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"01  /  BUSINESS AREAS & PARTNERS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"사업 분야와 파트너","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"회사 소개","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"r","x":86,"y":187,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":90,"y":208,"w":100,"h":92,"src":"8-1","fit":"contain"},
+      {"k":"t","x":219,"y":199,"w":562,"h":43,"t":"산업용 유압장비","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":219,"y":241,"w":561,"h":68,"t":"피스톤·베인·가변 베인·기어 펌프, 유압밸브,\n비례·집적·특수밸브 및 유압 액세서리","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":821,"y":187,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":825,"y":208,"w":100,"h":92,"src":"8-14","fit":"contain"},
+      {"k":"t","x":954,"y":199,"w":562,"h":43,"t":"유압 플랜트·선박·해양·조선","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":954,"y":241,"w":561,"h":68,"t":"제철·석유화학·발전소 유압 플랜트, 선박 댐퍼용\n인덱스 팩, 해상·육상용 전기 유압식 액추에이터","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":86,"y":321,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":90,"y":342,"w":100,"h":92,"src":"8-11","fit":"contain"},
+      {"k":"t","x":219,"y":333,"w":562,"h":43,"t":"산업기계용 유압 제품","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":219,"y":375,"w":561,"h":68,"t":"사출기용 매니폴드 블록, 서보제어시스템(ESS),\n고무 사출기, 프레스, 다이캐스트","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":821,"y":321,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":825,"y":342,"w":100,"h":92,"src":"8-15","fit":"contain"},
+      {"k":"t","x":954,"y":333,"w":562,"h":43,"t":"공압 기기","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":954,"y":375,"w":561,"h":68,"t":"CKD 공압 밸브·실린더·레귤레이터, 반도체용\n약액 밸브, 공작기계용 공압 패널","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":86,"y":455,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":90,"y":476,"w":100,"h":92,"src":"8-12","fit":"contain"},
+      {"k":"t","x":219,"y":467,"w":562,"h":43,"t":"유압 유니트와 실린더","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":219,"y":509,"w":561,"h":68,"t":"일반·공작기계용·대형 특수 유니트,\n유압·박형·제철 특수 실린더","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":821,"y":455,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":825,"y":476,"w":100,"h":92,"src":"8-16","fit":"contain"},
+      {"k":"t","x":954,"y":467,"w":562,"h":43,"t":"로봇 자동화 시스템","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":954,"y":509,"w":561,"h":68,"t":"ABB·YASKAWA·FANUC·NACHI·TOSHIBA·HYUNDAI\n스마트 팩토리, 물류, 비전 검사, 용접·세척·주조·버 제거","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":86,"y":589,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":90,"y":610,"w":100,"h":92,"src":"8-13","fit":"contain"},
+      {"k":"t","x":219,"y":601,"w":562,"h":43,"t":"건설기기·특장차·농기계용 유압 제품","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":219,"y":643,"w":561,"h":68,"t":"트랙터·콤바인·로더, 차량용 카트리지·솔레노이드·\n시퀀스·파일럿·체크·비례 감압 밸브","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":821,"y":589,"w":690,"h":1,"c":"#dae4ee"},
+      {"k":"i","x":825,"y":610,"w":100,"h":92,"src":"8-19","fit":"contain"},
+      {"k":"t","x":954,"y":601,"w":562,"h":43,"t":"측정시스템","z":28,"b":750,"c":"#0b2341"},
+      {"k":"t","x":954,"y":643,"w":561,"h":68,"t":"유량계 TUF-10·12, 계측기 UC-1·MW-10(11)·UW-30P,\n레벨계 KRG-10·HC-10","z":21,"b":480,"c":"#31465e","lh":1.35},
+      {"k":"r","x":86,"y":724,"w":1428,"h":2,"c":"#0b2341"},
+      {"k":"i","x":88,"y":744,"w":132,"h":52,"src":"8-2","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":249,"y":744,"w":132,"h":52,"src":"8-18","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":410,"y":744,"w":132,"h":52,"src":"8-4","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":571,"y":744,"w":132,"h":52,"src":"8-6","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":732,"y":744,"w":132,"h":52,"src":"8-5","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":893,"y":744,"w":132,"h":52,"src":"8-7","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":1054,"y":744,"w":132,"h":52,"src":"8-8","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":1215,"y":744,"w":132,"h":52,"src":"8-17","fit":"contain","alt":"협력사 로고"},
+      {"k":"i","x":1376,"y":744,"w":132,"h":52,"src":"8-10","fit":"contain","alt":"협력사 로고"}
+    ]},
+    {"id":9,"name":"국내외 사업장","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"01  /  NETWORK","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"국내외 사업장","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"회사 소개","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":186,"w":463,"h":614,"src":"map","fit":"contain","alt":"국내 사업장 위치"},
+      {"k":"r","x":589,"y":193,"w":925,"h":2,"c":"#0b2341"},
+      {"k":"t","x":589,"y":193,"w":166,"h":75,"t":"서울 본사","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":193,"w":745,"h":75,"t":"서울시 영등포구 선유로 70, 803호 (문래동3가, 우리벤처타운2)","z":23,"b":500,"c":"#31465e","lh":1.3},
+      {"k":"r","x":589,"y":268,"w":925,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":589,"y":268,"w":166,"h":75,"t":"수원 사업장","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":268,"w":745,"h":75,"t":"경기도 용인시 기흥구 흥덕1로 13 흥덕IT밸리 B동 10층 1003호","z":23,"b":500,"c":"#31465e","lh":1.3},
+      {"k":"r","x":589,"y":343,"w":925,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":589,"y":343,"w":166,"h":75,"t":"충청 M/O","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":343,"w":745,"h":75,"t":"충북 청주시 흥덕구 공단로 134, 711호 (송정동, 세중테크노밸리)","z":23,"b":500,"c":"#31465e","lh":1.3},
+      {"k":"r","x":589,"y":418,"w":925,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":589,"y":418,"w":166,"h":75,"t":"호남 M/O","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":418,"w":745,"h":75,"t":"전북 익산시 동서로 370 익산종합비즈니스센터 3층 306호","z":23,"b":500,"c":"#31465e","lh":1.3},
+      {"k":"r","x":589,"y":493,"w":925,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":589,"y":493,"w":166,"h":75,"t":"부산 지점","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":493,"w":745,"h":75,"t":"부산시 사상구 괘감로 37, 905호 (괘법동, 산업빌딩)","z":23,"b":500,"c":"#31465e","lh":1.3},
+      {"k":"r","x":589,"y":568,"w":925,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":589,"y":568,"w":166,"h":75,"t":"대구 공장","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":568,"w":745,"h":75,"t":"대구광역시 달성군 구지면 국가산단대로46길 23","z":23,"b":500,"c":"#31465e","lh":1.3},
+      {"k":"r","x":589,"y":643,"w":925,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":589,"y":643,"w":166,"h":75,"t":"발안 공장","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":643,"w":745,"h":75,"t":"경기도 화성시 향남읍 발안공단로4길 135","z":23,"b":500,"c":"#31465e","lh":1.3},
+      {"k":"r","x":589,"y":718,"w":925,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":589,"y":718,"w":166,"h":75,"t":"중국 우시 공장","z":24,"b":720,"c":"#075ccf"},
+      {"k":"t","x":769,"y":718,"w":745,"h":75,"t":"240-4, XIDA ROAD, MEICUN INDERSTRIAL CENTER,\nXINQU, WUXI CITY, CHINA","z":23,"b":500,"c":"#31465e","lh":1.3}
+    ]},
+    {"id":10,"name":"조직도","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"01  /  ORGANIZATION","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"조직도","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"회사 소개","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"t","x":661,"y":166,"w":278,"h":65,"t":"대표이사","z":30,"b":700,"c":"#ffffff","align":"center","fill":"#051a34","lh":1.33},
+      {"k":"r","x":800,"y":231,"w":2,"h":28,"c":"#a1b4ca"},
+      {"k":"r","x":176,"y":259,"w":1218,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":176,"y":259,"w":2,"h":28,"c":"#a1b4ca"},
+      {"k":"t","x":83,"y":287,"w":186,"h":60,"t":"PMC B·U","z":24,"b":700,"c":"#ffffff","align":"center","fill":"#075ccf","lh":1.33},
+      {"k":"r","x":609,"y":259,"w":2,"h":28,"c":"#a1b4ca"},
+      {"k":"t","x":506,"y":287,"w":206,"h":60,"t":"HPC B·U","z":24,"b":700,"c":"#ffffff","align":"center","fill":"#075ccf","lh":1.33},
+      {"k":"r","x":1081,"y":259,"w":2,"h":28,"c":"#a1b4ca"},
+      {"k":"t","x":963,"y":287,"w":236,"h":60,"t":"기획/생산 B·U","z":24,"b":700,"c":"#ffffff","align":"center","fill":"#075ccf","lh":1.33},
+      {"k":"r","x":1394,"y":259,"w":2,"h":28,"c":"#a1b4ca"},
+      {"k":"t","x":1283,"y":287,"w":222,"h":60,"t":"R&BD / 연구소","z":24,"b":700,"c":"#ffffff","align":"center","fill":"#075ccf","lh":1.33},
+      {"k":"r","x":176,"y":347,"w":2,"h":133,"c":"#a1b4ca"},
+      {"k":"r","x":124,"y":480,"w":104,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":124,"y":480,"w":2,"h":50,"c":"#a1b4ca"},
+      {"k":"r","x":228,"y":480,"w":2,"h":50,"c":"#a1b4ca"},
+      {"k":"r","x":99,"y":530,"w":50,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":99,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":149,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":203,"y":530,"w":50,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":203,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":253,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":609,"y":347,"w":2,"h":183,"c":"#a1b4ca"},
+      {"k":"r","x":352,"y":449,"w":257,"h":2,"c":"#a1b4ca"},
+      {"k":"t","x":260,"y":416,"w":184,"h":65,"t":"제어자동화 SB·U","z":21,"b":700,"c":"#075ccf","align":"center","fill":"#dbeaff","lh":1.33},
+      {"k":"r","x":352,"y":481,"w":2,"h":49,"c":"#a1b4ca"},
+      {"k":"r","x":325,"y":530,"w":54,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":325,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":379,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":609,"y":408,"w":81,"h":2,"c":"#a1b4ca"},
+      {"k":"t","x":687,"y":375,"w":149,"h":65,"t":"중국공장\n(TKW)","z":20,"b":700,"c":"#075ccf","align":"center","fill":"#dbeaff","lh":1.33},
+      {"k":"r","x":444,"y":530,"w":371,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":444,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":497,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":550,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":603,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":656,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":709,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":762,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":815,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":890,"y":259,"w":2,"h":314,"c":"#a1b4ca"},
+      {"k":"dash","x":891,"y":362,"w":190,"h":2,"c":"#5a7698"},
+      {"k":"dash","x":836,"y":409,"w":45,"h":2,"c":"#5a7698"},
+      {"k":"dash","x":898,"y":409,"w":42,"h":2,"c":"#5a7698"},
+      {"k":"r","x":1081,"y":347,"w":2,"h":22,"c":"#a1b4ca"},
+      {"k":"r","x":1004,"y":369,"w":246,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":1004,"y":369,"w":2,"h":17,"c":"#a1b4ca"},
+      {"k":"t","x":933,"y":386,"w":142,"h":65,"t":"대구공장\n생산·품질기술","z":19,"b":700,"c":"#075ccf","align":"center","fill":"#dbeaff","lh":1.33},
+      {"k":"r","x":1004,"y":451,"w":2,"h":79,"c":"#a1b4ca"},
+      {"k":"r","x":977,"y":530,"w":54,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":977,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":1031,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"t","x":1053,"y":458,"w":139,"h":53,"t":"PM SB·U","z":21,"b":700,"c":"#075ccf","align":"center","fill":"#dbeaff","lh":1.33},
+      {"k":"r","x":1122,"y":369,"w":2,"h":89,"c":"#a1b4ca"},
+      {"k":"r","x":1122,"y":511,"w":2,"h":19,"c":"#a1b4ca"},
+      {"k":"r","x":1096,"y":530,"w":52,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":1096,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":1148,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":1199,"y":369,"w":2,"h":204,"c":"#a1b4ca"},
+      {"k":"r","x":1250,"y":369,"w":2,"h":204,"c":"#a1b4ca"},
+      {"k":"dash","x":1250,"y":511,"w":69,"h":2,"c":"#5a7698"},
+      {"k":"dash","x":1319,"y":511,"w":2,"h":19,"c":"#5a7698"},
+      {"k":"r","x":1394,"y":347,"w":2,"h":135,"c":"#a1b4ca"},
+      {"k":"r","x":1345,"y":482,"w":120,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":1345,"y":482,"w":2,"h":48,"c":"#a1b4ca"},
+      {"k":"r","x":1465,"y":482,"w":2,"h":91,"c":"#a1b4ca"},
+      {"k":"r","x":1319,"y":530,"w":52,"h":2,"c":"#a1b4ca"},
+      {"k":"r","x":1319,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"r","x":1371,"y":530,"w":2,"h":43,"c":"#a1b4ca"},
+      {"k":"t","x":77,"y":573,"w":46,"h":219,"t":"공압사업팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":127,"y":573,"w":46,"h":219,"t":"계측기기","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":181,"y":573,"w":46,"h":219,"t":"공압시스템팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":231,"y":573,"w":46,"h":219,"t":"계측기기","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":303,"y":573,"w":46,"h":219,"t":"기술선행팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":357,"y":573,"w":46,"h":219,"t":"제어기술팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":422,"y":573,"w":46,"h":219,"t":"산기시스템팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":475,"y":573,"w":46,"h":219,"t":"충청영업팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":528,"y":573,"w":46,"h":219,"t":"제어시스템팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":581,"y":573,"w":46,"h":219,"t":"건기시스템팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":634,"y":573,"w":46,"h":219,"t":"영남사업팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":687,"y":573,"w":46,"h":219,"t":"공기사업팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":740,"y":573,"w":46,"h":219,"t":"P&M시스템팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":793,"y":573,"w":46,"h":219,"t":"FA기술영업팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":868,"y":573,"w":46,"h":219,"t":"재무회계팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":955,"y":573,"w":46,"h":219,"t":"생산기술팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1009,"y":573,"w":46,"h":219,"t":"품질기술팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1074,"y":573,"w":46,"h":219,"t":"PM영업","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1126,"y":573,"w":46,"h":219,"t":"PM생기","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1177,"y":573,"w":46,"h":219,"t":"수급경영팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1228,"y":573,"w":46,"h":219,"t":"기획선행팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1297,"y":573,"w":46,"h":219,"t":"AX개발","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1349,"y":573,"w":46,"h":219,"t":"시스템기술팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25},
+      {"k":"t","x":1443,"y":573,"w":46,"h":219,"t":"메카트로기술팀","z":22,"b":650,"c":"#0b2341","align":"center","fill":"#f2f6fa","vertical":true,"lh":1.25}
+    ]},
+    {"id":11,"name":"대구공장","bg":"#051a34","items":[
+      {"k":"i","x":420,"y":0,"w":1180,"h":900,"src":"12-1","fit":"cover","effect":"tint","decor":true},
+      {"k":"art","x":0,"y":0,"w":1600,"h":900,"style":"chapter"},
+      {"k":"i","x":88,"y":65,"w":198,"h":42.97,"src":"logo","fit":"contain","effect":"white","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":88,"y":227,"w":880,"h":54,"t":"SECTION    /    02","z":24,"b":700,"c":"#54dcff","ls":3},
+      {"k":"t","x":82,"y":303,"w":1230,"h":145,"t":"대구공장","z":95,"b":800,"c":"#ffffff","main":true},
+      {"k":"r","x":90,"y":525,"w":640,"h":1,"c":"#ffffff77"},
+      {"k":"t","x":90,"y":546,"w":310,"h":52,"t":"공장 개요와 주요 시설","z":29,"b":550,"c":"#ffffff","jump":12},
+      {"k":"t","x":445,"y":546,"w":310,"h":52,"t":"생산 설비","z":29,"b":550,"c":"#ffffff","jump":42},
+      {"k":"t","x":90,"y":606,"w":310,"h":52,"t":"측정 장비","z":29,"b":550,"c":"#ffffff","jump":43},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#ffffff55"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#bfd1e6"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"02     /     대구공장","z":18,"b":550,"c":"#bfd1e6","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#ffffff","align":"right","auto":"number"}
+    ]},
+    {"id":12,"name":"대구공장과 주요 시설","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"02  /  DAEGU PLANT","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"대구공장과 주요 시설","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"대구공장","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":188,"w":740,"h":300,"src":"12-1","fit":"cover","py":100},
+      {"k":"t","x":139,"y":393,"w":36,"h":36,"t":"1","z":20,"b":800,"c":"#ffffff","fill":"#075ccf","align":"center","radius":20},
+      {"k":"t","x":224,"y":411,"w":36,"h":36,"t":"2","z":20,"b":800,"c":"#ffffff","fill":"#075ccf","align":"center","radius":20},
+      {"k":"t","x":347,"y":385,"w":36,"h":36,"t":"3","z":20,"b":800,"c":"#ffffff","fill":"#075ccf","align":"center","radius":20},
+      {"k":"t","x":402,"y":356,"w":36,"h":36,"t":"4","z":20,"b":800,"c":"#ffffff","fill":"#075ccf","align":"center","radius":20},
+      {"k":"t","x":608,"y":333,"w":36,"h":36,"t":"5","z":20,"b":800,"c":"#ffffff","fill":"#075ccf","align":"center","radius":20},
+      {"k":"t","x":86,"y":502,"w":730,"h":56,"t":"대구광역시 달성군 구지면 국가산단대로46길 23","z":26,"b":580,"c":"#0b2341"},
+      {"k":"r","x":86,"y":592,"w":740,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":626,"w":235,"h":42,"t":"준공","z":23,"b":600,"c":"#61758b"},
+      {"k":"t","x":86,"y":665,"w":235,"h":71,"t":"2018.08","z":41,"b":800,"c":"#075ccf"},
+      {"k":"t","x":86,"y":741,"w":235,"h":44,"t":"","z":22,"b":550,"c":"#61758b"},
+      {"k":"t","x":336,"y":626,"w":235,"h":42,"t":"부지면적","z":23,"b":600,"c":"#61758b"},
+      {"k":"t","x":336,"y":665,"w":235,"h":71,"t":"20,826 ㎡","z":41,"b":800,"c":"#075ccf"},
+      {"k":"t","x":336,"y":741,"w":235,"h":44,"t":"약 6,300평","z":22,"b":550,"c":"#61758b"},
+      {"k":"t","x":586,"y":626,"w":235,"h":42,"t":"건축면적","z":23,"b":600,"c":"#61758b"},
+      {"k":"t","x":586,"y":665,"w":235,"h":71,"t":"9,917 ㎡","z":41,"b":800,"c":"#075ccf"},
+      {"k":"t","x":586,"y":741,"w":235,"h":44,"t":"약 3,000평","z":22,"b":550,"c":"#61758b"},
+      {"k":"r","x":876,"y":181,"w":638,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":876,"y":186,"w":48,"h":44,"t":"01","z":23,"b":750,"c":"#075ccf"},
+      {"k":"t","x":935,"y":186,"w":580,"h":44,"t":"복지 시설","z":25,"b":730,"c":"#0b2341"},
+      {"k":"t","x":935,"y":230,"w":580,"h":57,"t":"1F  식당, 경비실, 여성휴게실, 디지털 미디어룸\n2F  카페테리아, 피트니스룸","z":20,"b":500,"c":"#31465e","lh":1.32,"v":"top"},
+      {"k":"r","x":876,"y":292,"w":638,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":876,"y":297,"w":48,"h":44,"t":"02","z":23,"b":750,"c":"#075ccf"},
+      {"k":"t","x":935,"y":297,"w":580,"h":44,"t":"SR-Rooms","z":25,"b":730,"c":"#0b2341"},
+      {"k":"t","x":935,"y":341,"w":580,"h":29,"t":"1F  Pilot-Center","z":20,"b":500,"c":"#31465e","lh":1.32,"v":"top"},
+      {"k":"r","x":876,"y":375,"w":638,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":876,"y":380,"w":48,"h":44,"t":"03","z":23,"b":750,"c":"#075ccf"},
+      {"k":"t","x":935,"y":380,"w":580,"h":44,"t":"생산 1동 · 생산기술팀","z":25,"b":730,"c":"#0b2341"},
+      {"k":"t","x":935,"y":424,"w":580,"h":59,"t":"1F  가공·용접·도장·실린더 생산, 농기용 액추에이터 조립,\n유압 플랜트, 로봇 자동화 시스템, NCR-ROOM","z":20,"b":500,"c":"#31465e","lh":1.32,"v":"top"},
+      {"k":"r","x":876,"y":488,"w":638,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":876,"y":493,"w":48,"h":44,"t":"04","z":23,"b":750,"c":"#075ccf"},
+      {"k":"t","x":935,"y":493,"w":580,"h":44,"t":"사무·연구 시설","z":25,"b":730,"c":"#0b2341"},
+      {"k":"t","x":935,"y":537,"w":580,"h":118,"t":"1F  기획생산 B·U장실, 접견실, FA기술영업팀, 제어기술팀,\nP&M SYSTEM팀, 경영기획실\n2F  대표이사실, 응접실, 대회의실, 기술연구소, 재무회계팀\n3F  대강당","z":20,"b":500,"c":"#31465e","lh":1.32,"v":"top"},
+      {"k":"r","x":876,"y":660,"w":638,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":876,"y":665,"w":48,"h":44,"t":"05","z":23,"b":750,"c":"#075ccf"},
+      {"k":"t","x":935,"y":665,"w":580,"h":44,"t":"생산 2동 · 품질기술팀","z":25,"b":730,"c":"#0b2341"},
+      {"k":"t","x":935,"y":709,"w":580,"h":96,"t":"1F  자재창고, 사출기·공작기계 M/B 조립, 공작기계 유압 유니트,\nESS·밸브·펌프 조립, 세척실, 도장실\n2F  P/M SB·U, P/M 영업, P/M 생기","z":20,"b":500,"c":"#31465e","lh":1.32,"v":"top"}
+    ]},
+    {"id":13,"name":"주요 생산품","bg":"#051a34","items":[
+      {"k":"i","x":420,"y":0,"w":1180,"h":900,"src":"14d","fit":"cover","effect":"tint","decor":true},
+      {"k":"art","x":0,"y":0,"w":1600,"h":900,"style":"chapter"},
+      {"k":"i","x":88,"y":65,"w":198,"h":42.97,"src":"logo","fit":"contain","effect":"white","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":88,"y":227,"w":880,"h":54,"t":"SECTION    /    03","z":24,"b":700,"c":"#54dcff","ls":3},
+      {"k":"t","x":82,"y":303,"w":1230,"h":145,"t":"주요 생산품","z":95,"b":800,"c":"#ffffff","main":true},
+      {"k":"r","x":90,"y":525,"w":640,"h":1,"c":"#ffffff77"},
+      {"k":"t","x":90,"y":546,"w":310,"h":52,"t":"유압 부품","z":29,"b":550,"c":"#ffffff","jump":14},
+      {"k":"t","x":445,"y":546,"w":310,"h":52,"t":"서보제어시스템","z":29,"b":550,"c":"#ffffff","jump":17},
+      {"k":"t","x":90,"y":606,"w":310,"h":52,"t":"플랜트","z":29,"b":550,"c":"#ffffff","jump":20},
+      {"k":"t","x":445,"y":606,"w":310,"h":52,"t":"FA 자동화","z":29,"b":550,"c":"#ffffff","jump":23},
+      {"k":"t","x":90,"y":666,"w":310,"h":52,"t":"선박·산업용 장치","z":29,"b":550,"c":"#ffffff","jump":27},
+      {"k":"t","x":445,"y":666,"w":310,"h":52,"t":"초음파 유량계","z":29,"b":550,"c":"#ffffff","jump":40},
+      {"k":"t","x":90,"y":726,"w":310,"h":52,"t":"생산·측정 설비","z":29,"b":550,"c":"#ffffff","jump":42},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#ffffff55"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#bfd1e6"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"03     /     주요 생산품","z":18,"b":550,"c":"#bfd1e6","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#ffffff","align":"right","auto":"number"}
+    ]},
+    {"id":14,"name":"유압밸브·펌프·유니트","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  HYDRAULICS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"유압밸브·펌프·유니트","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":361,"h":185,"src":"14a","fit":"cover","alt":"유압밸브·펌프·유니트"},
+      {"k":"i","x":457,"y":207,"w":361,"h":185,"src":"14b","fit":"cover","alt":"유압밸브·펌프·유니트"},
+      {"k":"i","x":86,"y":401,"w":361,"h":183,"src":"14c","fit":"cover","alt":"유압밸브·펌프·유니트"},
+      {"k":"i","x":457,"y":401,"w":361,"h":183,"src":"14d","fit":"cover","alt":"유압밸브·펌프·유니트"},
+      {"k":"i","x":86,"y":593,"w":361,"h":184,"src":"14e","fit":"cover","alt":"유압밸브·펌프·유니트"},
+      {"k":"i","x":457,"y":593,"w":361,"h":184,"src":"14f","fit":"cover","alt":"유압밸브·펌프·유니트"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"유압밸브의 국산화에서\n일본 OEM 수출까지","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"국내 시장을 목표로 유압밸브 국산화를 시작한 지 약 15년이 지났습니다. 지금은 일본 고객사의 주문에 맞춰 밸브와 펌프를 생산합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"유압밸브","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"일본 OEM 수출","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"피스톤 펌프","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"OEM 생산 후 국내와 일본에 납품","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"유압 유니트","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"일본 공작기계 제조사에 공급","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":15,"name":"매니폴드 블록","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  HYDRAULICS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"매니폴드 블록","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":570,"src":"15b","fit":"cover","alt":"매니폴드 블록"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"사출성형기의 유압 호스\n배관을 간소화합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":180,"t":"고객이 요구하는 유로와 밸브 구성을 반영해 매니폴드 블록을 설계합니다. 설계부터 가공과 검사, 조립, 포장까지 한 생산 체계로 관리합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"제품 구성","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"매니폴드 블록과 유압밸브 조립체","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"적용 분야","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"사출성형기, 공작기계","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"납품 실적","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"국내 대형 사출기 제조사","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":16,"name":"매니폴드 블록 생산 과정","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  MANUFACTURING PROCESS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"매니폴드 블록 생산 과정","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":212,"w":275,"h":276,"src":"16a","fit":"cover"},
+      {"k":"r","x":86,"y":537,"w":274,"h":2,"c":"#dae4ee"},
+      {"k":"r","x":86,"y":533,"w":49,"h":8,"c":"#075ccf"},
+      {"k":"t","x":86,"y":560,"w":245,"h":42,"t":"01","z":25,"b":750,"c":"#075ccf"},
+      {"k":"t","x":86,"y":604,"w":264,"h":62,"t":"설계","z":37,"b":740,"c":"#0b2341"},
+      {"k":"t","x":86,"y":679,"w":270,"h":102,"t":"기술연구소에서 블록 설계와\n3D 설계 검토","z":22,"b":490,"c":"#31465e","lh":1.5,"v":"top"},
+      {"k":"i","x":374,"y":212,"w":275,"h":276,"src":"16b","fit":"cover"},
+      {"k":"r","x":374,"y":537,"w":274,"h":2,"c":"#dae4ee"},
+      {"k":"r","x":374,"y":533,"w":49,"h":8,"c":"#075ccf"},
+      {"k":"t","x":374,"y":560,"w":245,"h":42,"t":"02","z":25,"b":750,"c":"#075ccf"},
+      {"k":"t","x":374,"y":604,"w":264,"h":62,"t":"가공","z":37,"b":740,"c":"#0b2341"},
+      {"k":"t","x":374,"y":679,"w":270,"h":102,"t":"발안공장 MCT·NC 가공,\n평면 연마, 착색 및 도금","z":22,"b":490,"c":"#31465e","lh":1.5,"v":"top"},
+      {"k":"i","x":662,"y":212,"w":275,"h":276,"src":"16c","fit":"cover"},
+      {"k":"r","x":662,"y":537,"w":274,"h":2,"c":"#dae4ee"},
+      {"k":"r","x":662,"y":533,"w":49,"h":8,"c":"#075ccf"},
+      {"k":"t","x":662,"y":560,"w":245,"h":42,"t":"03","z":25,"b":750,"c":"#075ccf"},
+      {"k":"t","x":662,"y":604,"w":264,"h":62,"t":"부품 검사","z":37,"b":740,"c":"#0b2341"},
+      {"k":"t","x":662,"y":679,"w":270,"h":102,"t":"전수 검사와 내시경 검사,\n버 제거 및 고압 세척","z":22,"b":490,"c":"#31465e","lh":1.5,"v":"top"},
+      {"k":"i","x":950,"y":212,"w":275,"h":276,"src":"16d","fit":"cover"},
+      {"k":"r","x":950,"y":537,"w":274,"h":2,"c":"#dae4ee"},
+      {"k":"r","x":950,"y":533,"w":49,"h":8,"c":"#075ccf"},
+      {"k":"t","x":950,"y":560,"w":245,"h":42,"t":"04","z":25,"b":750,"c":"#075ccf"},
+      {"k":"t","x":950,"y":604,"w":264,"h":62,"t":"조립","z":37,"b":740,"c":"#0b2341"},
+      {"k":"t","x":950,"y":679,"w":270,"h":102,"t":"전용 조립대, 자동 반전기,\n무크레인 작업과 정토크 조립","z":22,"b":490,"c":"#31465e","lh":1.5,"v":"top"},
+      {"k":"i","x":1238,"y":212,"w":275,"h":276,"src":"16-2","fit":"cover"},
+      {"k":"r","x":1238,"y":537,"w":274,"h":2,"c":"#dae4ee"},
+      {"k":"r","x":1238,"y":533,"w":49,"h":8,"c":"#075ccf"},
+      {"k":"t","x":1238,"y":560,"w":245,"h":42,"t":"05","z":25,"b":750,"c":"#075ccf"},
+      {"k":"t","x":1238,"y":604,"w":264,"h":62,"t":"최종 검사","z":37,"b":740,"c":"#0b2341"},
+      {"k":"t","x":1238,"y":679,"w":270,"h":102,"t":"압력·누유·작동 검사 후\n방청 포장","z":22,"b":490,"c":"#31465e","lh":1.5,"v":"top"}
+    ]},
+    {"id":17,"name":"서보제어시스템","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  SERVO CONTROL SYSTEM   /   ESS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"서보제어시스템","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":312,"src":"17-5","fit":"cover","alt":"서보제어시스템"},
+      {"k":"i","x":86,"y":529,"w":238,"h":248,"src":"17-1","fit":"contain","alt":"서보제어시스템"},
+      {"k":"i","x":334,"y":529,"w":237,"h":248,"src":"17-3","fit":"contain","alt":"서보제어시스템"},
+      {"k":"i","x":581,"y":529,"w":237,"h":248,"src":"17-2","fit":"cover","alt":"서보제어시스템"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"필요한 만큼 유량을 공급해\n압력을 제어합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"유도 전동기를 쓰던 유압 파워 유니트에 서보모터 드라이브를 적용합니다. 모터의 회전수를 조절해 각 공정에 필요한 유량을 공급합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"시스템","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"ESS  ·  Energy Saving System","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"성형 설비","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"사출성형기, 고무 성형기","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"기타 적용","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"프레스, 다이캐스팅","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":18,"name":"서보제어시스템 성능","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  SERVO CONTROL SYSTEM   /   PERFORMANCE","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"서보제어시스템 성능","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":309,"src":"18-3","fit":"cover","alt":"서보제어시스템 성능"},
+      {"k":"i","x":782,"y":526,"w":732,"h":251,"src":"17-1","fit":"contain","alt":"서보제어시스템 성능"},
+      {"k":"t","x":86,"y":202,"w":626,"h":72,"t":"사출 위치와 압력 제어","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":293,"w":626,"h":156,"t":"서보모터의 빠른 응답으로 금형 개폐 정밀도를 높입니다. 모터의 회전수를 높이면 펌프 토출 속도가 올라가 시스템이 더 빠르게 작동합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":469,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":470,"w":158,"h":73,"t":"사출단 위치","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":470,"w":455,"h":73,"t":"0.1 mm 정밀 제어","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"성형 정밀도","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"고정밀 금형 기준 0.3%","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"시스템 압력","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"PID 제어로 ±0.5 bar 범위 유지","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"고속 응답","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"시스템에 따라 유량 응답 최대 20 mm/s","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":19,"name":"실린더","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  HYDRAULIC CYLINDER","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"실린더","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":340,"h":254,"src":"19-1","fit":"contain","alt":"실린더"},
+      {"k":"i","x":436,"y":207,"w":382,"h":254,"src":"19-5","fit":"cover","alt":"실린더"},
+      {"k":"i","x":86,"y":471,"w":361,"h":148,"src":"19-3","fit":"cover","alt":"실린더"},
+      {"k":"i","x":457,"y":471,"w":361,"h":148,"src":"19-2","fit":"cover","alt":"실린더"},
+      {"k":"i","x":86,"y":629,"w":361,"h":148,"src":"19-4","fit":"cover","alt":"실린더"},
+      {"k":"i","x":457,"y":629,"w":361,"h":148,"src":"19-6","fit":"cover","alt":"실린더"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"유압을 직선운동으로\n바꾸는 장치","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":256,"t":"유압 시스템의 마지막 단계에서 작동유의 압력으로 피스톤을 왕복시켜 기계를 움직입니다. 다른 액추에이터에 비해 가격이 낮고 압력을 조절하기 쉽습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"적용 설비","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"사출성형기, 공작기계, 프레스","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"산업 분야","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"중장비와 직선운동이 필요한 산업기계","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":20,"name":"플랜트용 유압시스템","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  PLANT ENGINEERING","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"플랜트용 유압시스템","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":319,"src":"20-1","fit":"cover","alt":"플랜트용 유압시스템"},
+      {"k":"i","x":782,"y":536,"w":361,"h":241,"src":"20-4","fit":"cover","alt":"플랜트용 유압시스템"},
+      {"k":"i","x":1153,"y":536,"w":361,"h":241,"src":"20-5","fit":"cover","alt":"플랜트용 유압시스템"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"석유화학과 발전 설비에서\n철강 플랜트까지","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":180,"t":"2000년대 초 석유화학·발전소·환경 설비에 필요한 유압시스템 공급을 시작했습니다. 이후 철강 분야로 사업을 넓혔습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"공급 범위","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"유압 유니트, 실린더, 제어반, 밸브 스탠드","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"현장 업무","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"프로젝트별 현장 배관 공사 및 감독","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"철강 분야","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"소결 설비 윤활시스템, 래들 이송 설비 등","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":21,"name":"플랜트 공급 실적","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  PLANT PROJECTS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"플랜트 공급 실적","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":86,"y":168,"w":1428,"h":47,"t":"석유화학·발전·환경 설비와 산업기계","z":26,"b":500,"c":"#61758b"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"r","x":86,"y":242,"w":1428,"h":58,"c":"#0b2341"},
+      {"k":"t","x":101,"y":243,"w":669.72,"h":56,"t":"프로젝트","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":243,"w":698.28,"h":56,"t":"공급 범위","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":301,"w":669.72,"h":52,"t":"합성고무 생산 라인 (2,000 LT, 연간 1~3건)","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":301,"w":698.28,"h":52,"t":"유니트, 실린더, 제어반, 감독","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":354,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":355,"w":669.72,"h":52,"t":"이송 크레인(RTGC)과 컨테이너 크레인(RMQC)","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":355,"w":698.28,"h":52,"t":"유니트, 실린더, 제어반, 드럼 조립체, 현장 배관","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":409,"w":669.72,"h":52,"t":"튜브밀 유압시스템 (해외 수출 포함)","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":409,"w":698.28,"h":52,"t":"유니트, 밸브 스탠드, 현장 배관, 감독","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":462,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":463,"w":669.72,"h":52,"t":"자동차 라인 호닝·브로칭 설비","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":463,"w":698.28,"h":52,"t":"유압 유니트, 매니폴드 블록 조립체","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":517,"w":669.72,"h":52,"t":"화약 생산 라인 설비","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":517,"w":698.28,"h":52,"t":"유압 유니트, 밸브 스탠드 조립체, 유압 실린더","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":570,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":571,"w":669.72,"h":52,"t":"자동차 실린더 헤드 세척 설비","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":571,"w":698.28,"h":52,"t":"유압 유니트, 밸브 스탠드 조립체","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":625,"w":669.72,"h":52,"t":"폐기물 소각 설비","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":625,"w":698.28,"h":52,"t":"유니트, 실린더, 제어반, 감독","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":678,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":679,"w":669.72,"h":52,"t":"화력발전소 처리 설비","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":679,"w":698.28,"h":52,"t":"유압 유니트, 현장 배관, 제어반, 감독","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":733,"w":669.72,"h":52,"t":"연료 공급 펌프 출구 밸브 구동","z":25,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":800.72,"y":733,"w":698.28,"h":52,"t":"유압 유니트","z":25,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":786,"w":1428,"h":2,"c":"#dae4ee"}
+    ]},
+    {"id":22,"name":"철강 산업 유압시스템 공급 실적","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  STEEL INDUSTRY","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"철강 산업 유압시스템 공급 실적","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":86,"y":168,"w":1428,"h":47,"t":"POSCO 국내외 프로젝트","z":26,"b":500,"c":"#61758b"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"r","x":86,"y":242,"w":1428,"h":58,"c":"#0b2341"},
+      {"k":"t","x":101,"y":243,"w":969.6,"h":56,"t":"프로젝트","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":243,"w":398.4,"h":56,"t":"사업장","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":301,"w":969.6,"h":52,"t":"1 STEEL VOD SWITCHING DEVICE HYDRAULIC SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":301,"w":398.4,"h":52,"t":"POSCO (PH)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":354,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":355,"w":969.6,"h":52,"t":"1 STEEL VOD COVER LIFTING HYDRAULIC SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":355,"w":398.4,"h":52,"t":"POSCO (PH)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":409,"w":969.6,"h":52,"t":"SINTERING OIL LUBRICATION & GREASE SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":409,"w":398.4,"h":52,"t":"POSCO (BRAZIL)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":462,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":463,"w":969.6,"h":52,"t":"SINTERING OIL LUBRICATION & GREASE SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":463,"w":398.4,"h":52,"t":"POSCO (INDONESIA)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":517,"w":969.6,"h":52,"t":"STS OPEN LADLE TILTING DEVICE HYDRAULIC SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":517,"w":398.4,"h":52,"t":"POSCO (PH)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":570,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":571,"w":969.6,"h":52,"t":"STS LADLE LIFTING DECK HYDRAULIC SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":571,"w":398.4,"h":52,"t":"POSCO (PH)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":625,"w":969.6,"h":52,"t":"STS LADLE REPAIR HYDRAULIC SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":625,"w":398.4,"h":52,"t":"POSCO (PH)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":678,"w":1428,"h":54,"c":"#f2f6fa"},
+      {"k":"t","x":101,"y":679,"w":969.6,"h":52,"t":"COLD MILL CAL HYDRAULIC SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":679,"w":398.4,"h":52,"t":"POSCO (INDIA)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":101,"y":733,"w":969.6,"h":52,"t":"STEEL LADLE RH/LF HYDRAULIC SYSTEM","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":1100.6,"y":733,"w":398.4,"h":52,"t":"POSCO (INDONESIA)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":86,"y":786,"w":1428,"h":2,"c":"#dae4ee"}
+    ]},
+    {"id":23,"name":"FA 자동화","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  FACTORY AUTOMATION","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"FA 자동화","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":319,"src":"23-4","fit":"cover","alt":"FA 자동화"},
+      {"k":"i","x":86,"y":536,"w":361,"h":241,"src":"robot","fit":"cover","alt":"FA 자동화"},
+      {"k":"i","x":457,"y":536,"w":361,"h":241,"src":"23-2","fit":"cover","alt":"FA 자동화"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"공정에 맞춘 로봇과\n물류 설비의 연동","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"생산 현장의 작업 순서와 이송 조건을 검토해 자동화 시스템을 구성하고 기술 지원을 제공합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"생산 자동화","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"용접, 세척, 주조, 버 제거, 비전 검사","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"물류 자동화","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"컨베이어, 반송 리프트, 무인 이송 로봇","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"시스템 구성","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"산업용 로봇과 제어반, 공정 간 통신","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":24,"name":"도장·물류 자동화","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  FACTORY AUTOMATION   /   01","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"도장·물류 자동화","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":309,"src":"24-2","fit":"contain","alt":"도장·물류 자동화"},
+      {"k":"i","x":782,"y":526,"w":732,"h":251,"src":"24-1","fit":"cover","alt":"도장·물류 자동화"},
+      {"k":"t","x":86,"y":202,"w":626,"h":72,"t":"로봇을 이용한 정형과 시유","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":293,"w":626,"h":156,"t":"2단 체인 컨베이어와 반송 리프트로 제품을 투입하고 배출합니다. 시유는 제품 표면에 유약을 바르는 공정입니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":469,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":470,"w":158,"h":73,"t":"제진·정형","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":470,"w":455,"h":73,"t":"무인 제진과 현대 12 kg 로봇 1대","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"이송","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"현대 220 kg 로봇 1대","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"시유","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"야스카와 방폭형 12 kg 로봇 2대","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"제어반","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"LS Electric, CC-Link & Ethernet","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":25,"name":"컨베이어 물류 자동화","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  FACTORY AUTOMATION   /   02","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"컨베이어 물류 자동화","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":166,"src":"25-2","fit":"contain","alt":"컨베이어 물류 자동화"},
+      {"k":"i","x":86,"y":381,"w":732,"h":396,"src":"25-1","fit":"contain","alt":"컨베이어 물류 자동화"},
+      {"k":"t","x":888,"y":202,"w":626,"h":72,"t":"팔레트 적재와 제품 이송","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":293,"w":626,"h":232,"t":"팔레트 매거진(팔레타이저)과 컨베이어를 연결해 전처리부터 건조까지 제품을 이송합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"공정 순서","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"전처리 → 인쇄 → 검사 → 건조","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"핸들링 로봇","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"현대 220 kg 로봇 2대","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"제어반","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"Mitsubishi, CC-Link & Ethernet","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":26,"name":"프레스 핸들링과 자율주행 물류","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  FACTORY AUTOMATION   /   03","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"프레스 핸들링과 자율주행 물류","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":319,"src":"26-2","fit":"contain","alt":"프레스 핸들링과 자율주행 물류"},
+      {"k":"i","x":782,"y":536,"w":361,"h":241,"src":"26-1","fit":"contain","alt":"프레스 핸들링과 자율주행 물류"},
+      {"k":"i","x":1153,"y":536,"w":361,"h":241,"src":"26-3","fit":"contain","alt":"프레스 핸들링과 자율주행 물류"},
+      {"k":"t","x":86,"y":202,"w":626,"h":72,"t":"프레스와 AMR 연동","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":293,"w":626,"h":156,"t":"소재를 투입하고 정렬한 뒤 배출하는 작업에 핸들링 로봇과 자율주행 로봇을 적용합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":469,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":470,"w":158,"h":73,"t":"프레스","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":470,"w":455,"h":73,"t":"1,500톤, 800톤","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"핸들링 로봇","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"현대 220 kg 로봇 2대","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"AMR","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"유진로봇 자율주행 로봇","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"제어반","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"Mitsubishi, CC-Link & Ethernet","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":27,"name":"인덱스 팩","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  MARINE   /   INDEX PACK","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"인덱스 팩","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":319,"src":"27-2","fit":"cover","alt":"인덱스 팩"},
+      {"k":"i","x":86,"y":536,"w":361,"h":241,"src":"27-1","fit":"contain","alt":"인덱스 팩"},
+      {"k":"i","x":457,"y":536,"w":361,"h":241,"src":"27detail","fit":"cover","alt":"인덱스 팩"},
+      {"k":"t","x":888,"y":202,"w":626,"h":72,"t":"선박 환기 댐퍼의 자동 개폐","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":293,"w":626,"h":156,"t":"증기 발화를 막기 위한 방폭 설계와 댐퍼를 자동으로 닫는 Fail-Safe 기능을 갖춘 전기 유압식 액추에이터입니다. 기어 해석과 밀봉 기술을 적용해 국산화했습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":469,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":470,"w":158,"h":73,"t":"구동 토크","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":470,"w":455,"h":73,"t":"200 N·m 초과","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"최대 작동 압력","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"225 bar","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"방폭 구조","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"Ex-d-IIC-T6  ·  ATEX","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"밀봉 구조 개선","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"누설량 0.5 → 0.05 cc/min","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":28,"name":"전자식 수평 제어 밸브","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  AGRICULTURE   /   LEVEL CONTROL","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"전자식 수평 제어 밸브","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":309,"src":"28p","fit":"cover","alt":"전자식 수평 제어 밸브"},
+      {"k":"i","x":782,"y":526,"w":732,"h":251,"src":"28-2","fit":"contain","alt":"전자식 수평 제어 밸브"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"트랙터 후방 작업기의\n수평을 유지합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":180,"t":"트랙터의 운행 속도에 실시간으로 반응하는 비례 유량 제어 방식입니다. 컨트롤러가 작업기 자세에 따라 밸브에 제어 신호를 보냅니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"적용 대상","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"트랙터 후방 작업기","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"제어 방식","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"비례 유량 제어","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"구성","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"수평 제어 밸브, 실린더, 컨트롤러","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":29,"name":"수평 제어 밸브의 작동 특성","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  AGRICULTURE   /   FLOW CONTROL","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"수평 제어 밸브의 작동 특성","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":570,"src":"29-1","fit":"contain","alt":"수평 제어 밸브의 작동 특성"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"유량 제어로 실린더의\n반복 진동을 줄입니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"기존 ON/OFF 방식에서 제어값이 오르내리며 출력이 불안정해지는 헌팅 현상을 줄이고, 유량을 조절해 응답성을 높입니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"속도 제어","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"운행 중 경사도에 따라 속도 조절","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"충격 완화","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"작동 시 램프 제어 적용","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"하강 제어","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"실린더 하강 시 배압을 낮춰 동력 손실 완화","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":30,"name":"사이드 스러스터","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  MARINE   /   SIDE THRUSTER","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"사이드 스러스터","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":309,"src":"30p","fit":"cover","alt":"사이드 스러스터"},
+      {"k":"i","x":782,"y":526,"w":732,"h":251,"src":"30ship","fit":"contain","alt":"사이드 스러스터"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"선수와 선미에서\n선박의 옆 움직임을 제어합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":256,"t":"선박 앞쪽이나 뒤쪽에 설치해 예인선의 도움 없이 접안과 이안을 할 수 있도록 돕습니다. 양식장 관리선처럼 좁은 공간에서 움직이는 선박에도 적용합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"설치 위치","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"선수(Bow) 또는 선미(Stern)","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"운용 방식","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"선수·선미 개별 작동 또는 동시 작동","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":31,"name":"스러스터 제어기","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  MARINE   /   TRC SERIES","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"스러스터 제어기","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":570,"src":"31-1","fit":"contain","alt":"스러스터 제어기"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"프로펠러 회전 속도를\n정밀하게 제어합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"사이드 스러스터와 TRC 시리즈 제어기를 함께 사용합니다. 리니어 전동 모터로 유량을 조절해 운항자가 필요한 회전 속도를 설정할 수 있습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"제어기","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"TRC 시리즈","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"제어 대상","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"스러스터 프로펠러 회전 속도","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"적용 방식","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"선박과 고객의 운항 조건에 맞춰 구성","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":32,"name":"ESR 전기 유압식 액추에이터","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  ACTUATION   /   ELECTRO-SPRING RETURN ACTUATOR","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"ESR 전기 유압식 액추에이터","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":570,"src":"32p","fit":"contain","alt":"ESR 전기 유압식 액추에이터"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"유압 실린더와 동력원을\n한 장치에 통합했습니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":180,"t":"원자력발전소의 안전 관련 장비에 사용하는 일체형 시스템입니다. 실린더 위치를 제어해 밸브와 댐퍼를 정밀하게 구동합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"모델","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"TIP-1400S-ESR","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"작동 출력","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"최대 1,400 kg","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"적용 장비","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"밸브, 댐퍼 및 위치 제어 장비","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":33,"name":"ESR의 안전 기능과 구조","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  ACTUATION   /   SPRING RETURN","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"ESR의 안전 기능과 구조","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":309,"src":"33-1","fit":"contain","alt":"ESR의 안전 기능과 구조"},
+      {"k":"i","x":86,"y":526,"w":732,"h":251,"src":"32-2","fit":"contain","alt":"ESR의 안전 기능과 구조"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"스프링 복귀 방식의\nFail-Safe 기능","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"고장 시 안전한 상태로 복귀하도록 설계했습니다. 모듈 구조로 유지보수가 쉽고 외부 동력원과 별도 압력 라인이 필요하지 않습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"내구성","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"스프링과 실린더의 강성 및 부식 방지 설계","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"내진성","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"무게 중심을 낮춘 구조","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"설치·조정","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"수직·수평 장착, 최대 스트로크 90~100 mm 조절","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":34,"name":"소각로 설비","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  ENVIRONMENT   /   INCINERATION","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"소각로 설비","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":309,"src":"34p","fit":"cover","alt":"소각로 설비"},
+      {"k":"i","x":782,"y":526,"w":732,"h":251,"src":"34-2","fit":"cover","alt":"소각로 설비"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"폐기물 소각을 위한\n유압 구동과 제어","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":256,"t":"생활폐기물 직매립 제한에 따라 소각 처리 용량과 운전 효율이 중요해지고 있습니다. 소각 처리는 매립지 부담을 줄이고 폐기물을 위생적으로 처리하며 열에너지를 회수할 수 있습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"구동 장치","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"유압 유니트와 실린더","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"제어 장치","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"메인 컨트롤 패널","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":35,"name":"소각로 시스템 구성과 공급 실적","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  ENVIRONMENT   /   SYSTEM INTEGRATION","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"소각로 시스템 구성과 공급 실적","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":570,"src":"35-1","fit":"contain","alt":"소각로 시스템 구성과 공급 실적"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"소각로 구동부와\n제어시스템을 연결합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"유압시스템에 2속 제어와 동조 제어를 적용해 장비 수명을 늘리는 데 도움을 줍니다. 2017년 안동 소각로 설비 건설을 시작으로 국내외 사업에 참여했습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"국내 실적","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"안동, 제주, 군산, 여수, 전주, 울산, 대구 성서","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"해외 실적","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"대만 충타이·난야","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"공급 범위","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"유압시스템, 제어시스템, 메인 컨트롤 패널","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":36,"name":"타함소화장치용 컨트롤 콘솔","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  MARINE   /   FIRE FIGHTING","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"타함소화장치용 컨트롤 콘솔","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":309,"src":"36p","fit":"cover","alt":"타함소화장치용 컨트롤 콘솔"},
+      {"k":"i","x":782,"y":526,"w":732,"h":251,"src":"36-4","fit":"contain","alt":"타함소화장치용 컨트롤 콘솔"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"선박에서 소방 설비를\n원격으로 조작합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":180,"t":"소방선과 경비정 등에서 다른 선박의 화재를 진압할 때 쓰는 타함소화장치용 콘솔입니다. 선박의 운용 환경에 맞춰 제어 장치와 조작부를 구성합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"운용 위치","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"선박 내 컨트롤 콘솔","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"제어 구성","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"조작부와 내부 제어 배선","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"적용 분야","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"소방선, 경비정, 관공선 등 특수선","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":37,"name":"선박용 콘솔 시스템 구성","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  MARINE   /   REMOTE CONTROL","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"선박용 콘솔 시스템 구성","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":570,"src":"37-1","fit":"contain","alt":"선박용 콘솔 시스템 구성"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"선박별 통신·조명·소화장치를\n하나의 콘솔에서 제어합니다","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"선박의 종류와 소방 설비 구성에 맞춰 원격 제어 장비를 조합합니다. 소화장치를 비롯해 고객이 요청한 형태의 콘솔을 설계하고 설치합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"통신","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"전화, 방송","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"감시·조명","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"CCTV, 탐조등","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"소화장치","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"소방 펌프, 밸브, 방수포 등","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":38,"name":"MHP 소형 유압 동력원","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  HYDRAULIC POWER   /   MICRO HYDRAULIC POWER PACK","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"MHP 소형 유압 동력원","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":782,"y":207,"w":732,"h":309,"src":"38p","fit":"contain","alt":"MHP 소형 유압 동력원"},
+      {"k":"i","x":782,"y":526,"w":732,"h":251,"src":"38-2","fit":"contain","alt":"MHP 소형 유압 동력원"},
+      {"k":"t","x":86,"y":202,"w":626,"h":124,"t":"작은 공간에 설치하는\n유압 파워 팩","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":86,"y":345,"w":626,"h":180,"t":"MHP는 유압 장비의 소형화와 정밀 제어를 위해 개발한 동력원입니다. 설치 공간을 줄이고 운용과 유지보수가 쉽도록 설계했습니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":86,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":546,"w":158,"h":73,"t":"제품 유형","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":546,"w":455,"h":73,"t":"표준형(STD), 방폭형(Ex)","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":622,"w":158,"h":73,"t":"구동 방식","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":622,"w":455,"h":73,"t":"단동식, 복동식","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":698,"w":158,"h":73,"t":"전시","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":257,"y":698,"w":455,"h":73,"t":"2024년 중소기업 기술경영혁신대전","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":86,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":39,"name":"MHP 적용 분야","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  HYDRAULIC POWER   /   APPLICATIONS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"MHP 적용 분야","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":207,"w":732,"h":570,"src":"39-1","fit":"contain","alt":"MHP 적용 분야"},
+      {"k":"t","x":888,"y":202,"w":626,"h":124,"t":"선박부터 수처리 시설,\n발전소까지","z":43,"b":770,"c":"#0b2341","lh":1.26},
+      {"k":"t","x":888,"y":345,"w":626,"h":180,"t":"정밀한 밸브 제어가 필요한 현장에 소형 유압 동력원을 적용합니다. 설비 특성과 운전 조건을 고려해 제어 장치를 구성합니다.","z":27,"b":470,"c":"#31465e","lh":1.62,"v":"top"},
+      {"k":"r","x":888,"y":545,"w":626,"h":2,"c":"#075ccf"},
+      {"k":"t","x":888,"y":546,"w":158,"h":73,"t":"선박","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":546,"w":455,"h":73,"t":"평형수 밸브 제어시스템, 선박용 방폭 밸브","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":621,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":622,"w":158,"h":73,"t":"수처리","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":622,"w":455,"h":73,"t":"정수장, 수처리 시설","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":697,"w":626,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":888,"y":698,"w":158,"h":73,"t":"발전소","z":23,"b":720,"c":"#075ccf"},
+      {"k":"t","x":1059,"y":698,"w":455,"h":73,"t":"냉각수 및 스팀 제어 라인","z":23,"b":540,"c":"#0b2341","lh":1.34},
+      {"k":"r","x":888,"y":773,"w":626,"h":1,"c":"#dae4ee"}
+    ]},
+    {"id":40,"name":"초음파 유량계  TUF-10","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  ULTRASONIC FLOWMETER","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"초음파 유량계  TUF-10","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":208,"w":477,"h":277,"src":"tuf40","fit":"contain","alt":"TUF-10"},
+      {"k":"t","x":86,"y":506,"w":477,"h":108,"t":"배관 외부에 설치하는\n클램프 온 방식","z":36,"b":750,"c":"#0b2341","lh":1.35},
+      {"k":"t","x":86,"y":631,"w":477,"h":161,"t":"압력 손실 없이 유량을 측정합니다. 하한 유량 제한, 정·역방향 전환, 출력 점검, 미수신·범위 초과 경고, 자동 게인, 측정 방해 탐지, 영점·SPAN 보정, 적산값 설정, 필터링, 자가진단, 질량 표시, 데이터 저장과 단위 설정을 지원합니다.","z":22,"b":480,"c":"#31465e","lh":1.5,"v":"top"},
+      {"k":"r","x":617,"y":181,"w":897,"h":47.64,"c":"#0b2341"},
+      {"k":"t","x":632,"y":182,"w":185.28,"h":45.64,"t":"항목","z":20,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":182,"w":651.72,"h":45.64,"t":"제품 사양","z":20,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":229.64,"w":185.28,"h":38.6,"t":"방식·회선","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":229.64,"w":651.72,"h":38.6,"t":"초음파 전파 시간차 방식  ·  1, 2, 최대 4 path","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":269.23,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":270.23,"w":185.28,"h":38.6,"t":"측정 유체","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":270.23,"w":651.72,"h":38.6,"t":"상수, 하천수, 공업용수, 농업용수, 해수, 오수, 순수 등","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":310.83,"w":185.28,"h":38.6,"t":"배관 규격","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":310.83,"w":651.72,"h":38.6,"t":"25A ~ 6000A","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":350.43,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":351.43,"w":185.28,"h":38.6,"t":"배관 재질","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":351.43,"w":651.72,"h":38.6,"t":"강철, STS, 주철, 덕타일 주철, PVC, FRP, FRPM 등","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":392.03,"w":185.28,"h":38.6,"t":"내부 라이닝","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":392.03,"w":651.72,"h":38.6,"t":"없음, 폴리머, 에폭시, FRP 등","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":431.62,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":432.62,"w":185.28,"h":38.6,"t":"범위·정확도","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":432.62,"w":651.72,"h":38.6,"t":"유속 환산 −30 ~ +30 m/s  ·  약 ±0.5% 이내","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":473.22,"w":185.28,"h":38.6,"t":"측정 방법","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":473.22,"w":651.72,"h":38.6,"t":"V법, Z법, X법","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":512.82,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":513.82,"w":185.28,"h":38.6,"t":"본체 사용 온도","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":513.82,"w":651.72,"h":38.6,"t":"−10 ~ +60 ℃","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":554.42,"w":185.28,"h":38.6,"t":"출력","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":554.42,"w":651.72,"h":38.6,"t":"RS232C, 4~20 mA 2개 동시 출력, 접점 4포트(적산·경고)","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":594.01,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":595.01,"w":185.28,"h":38.6,"t":"본체 보호·재질","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":595.01,"w":651.72,"h":38.6,"t":"IP67  /  알루미늄","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":635.61,"w":185.28,"h":38.6,"t":"본체 무게","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":635.61,"w":651.72,"h":38.6,"t":"약 10 kg","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":675.21,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":676.21,"w":185.28,"h":38.6,"t":"전원 전압","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":676.21,"w":651.72,"h":38.6,"t":"AC 100~230 V ±10%, 50/60 Hz ±10%","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":716.81,"w":185.28,"h":38.6,"t":"센서","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":716.81,"w":651.72,"h":38.6,"t":"IP67  /  −10 ~ +65 ℃  /  SSC13","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":756.4,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":757.4,"w":185.28,"h":38.6,"t":"센서 무게·연결","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":757.4,"w":651.72,"h":38.6,"t":"약 2.5 kg (1세트 2개), 동축 케이블 5 m","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":797,"w":897,"h":2,"c":"#dae4ee"}
+    ]},
+    {"id":41,"name":"초음파 유량계  TUF-12","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  ULTRASONIC FLOWMETER","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"초음파 유량계  TUF-12","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":208,"w":477,"h":277,"src":"tuf41","fit":"contain","alt":"TUF-12"},
+      {"k":"t","x":86,"y":506,"w":477,"h":108,"t":"배관 구경에 맞춘 설계로\n설치가 간편합니다","z":36,"b":750,"c":"#0b2341","lh":1.35},
+      {"k":"t","x":86,"y":631,"w":477,"h":161,"t":"연속 미수신이나 다량의 기포로 인한 측정 장애를 감지해 오류를 알립니다. 내부 회로를 진단하고 고장 경보를 보냅니다. 전원이 꺼져도 설정값과 적산값을 유지합니다.","z":22,"b":480,"c":"#31465e","lh":1.5,"v":"top"},
+      {"k":"r","x":617,"y":181,"w":897,"h":47.64,"c":"#0b2341"},
+      {"k":"t","x":632,"y":182,"w":185.28,"h":45.64,"t":"항목","z":20,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":182,"w":651.72,"h":45.64,"t":"제품 사양","z":20,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":229.64,"w":185.28,"h":38.6,"t":"방식·회선","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":229.64,"w":651.72,"h":38.6,"t":"초음파 전파 시간차 방식  ·  1 path","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":269.23,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":270.23,"w":185.28,"h":38.6,"t":"측정 유체","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":270.23,"w":651.72,"h":38.6,"t":"상수, 하천수, 공업용수, 농업용수, 해수, 오수, 순수 등","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":310.83,"w":185.28,"h":38.6,"t":"배관 규격","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":310.83,"w":651.72,"h":38.6,"t":"25A ~ 600A","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":350.43,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":351.43,"w":185.28,"h":38.6,"t":"배관 재질","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":351.43,"w":651.72,"h":38.6,"t":"강철, STS, 주철, 덕타일 주철, PVC, FRP, FRPM 등","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":392.03,"w":185.28,"h":38.6,"t":"내부 라이닝","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":392.03,"w":651.72,"h":38.6,"t":"없음, 폴리머, 에폭시, FRP 등","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":431.62,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":432.62,"w":185.28,"h":38.6,"t":"범위·정확도","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":432.62,"w":651.72,"h":38.6,"t":"유속 환산 −5 ~ +5 m/s  ·  ±0.5% 이내","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":473.22,"w":185.28,"h":38.6,"t":"측정 방법","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":473.22,"w":651.72,"h":38.6,"t":"V법, Z법","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":512.82,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":513.82,"w":185.28,"h":38.6,"t":"본체 사용 온도","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":513.82,"w":651.72,"h":38.6,"t":"−10 ~ +50 ℃","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":554.42,"w":185.28,"h":38.6,"t":"출력","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":554.42,"w":651.72,"h":38.6,"t":"4~20 mA 절연 아날로그 출력, 적산 펄스 접점 출력","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":594.01,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":595.01,"w":185.28,"h":38.6,"t":"본체 보호·재질","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":595.01,"w":651.72,"h":38.6,"t":"IP67  /  플라스틱","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":635.61,"w":185.28,"h":38.6,"t":"본체 무게","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":635.61,"w":651.72,"h":38.6,"t":"약 4.5 kg","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":675.21,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":676.21,"w":185.28,"h":38.6,"t":"전원 전압","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":676.21,"w":651.72,"h":38.6,"t":"AC 100~230 V ±10%, 50/60 Hz ±2 Hz","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":632,"y":716.81,"w":185.28,"h":38.6,"t":"센서","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":716.81,"w":651.72,"h":38.6,"t":"IP67  /  −20 ~ +60 ℃  /  SSC13","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":756.4,"w":897,"h":40.6,"c":"#f2f6fa"},
+      {"k":"t","x":632,"y":757.4,"w":185.28,"h":38.6,"t":"센서 무게·연결","z":20,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":847.28,"y":757.4,"w":651.72,"h":38.6,"t":"약 2.5 kg (1세트 2개), 동축 케이블 5 m","z":20,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"r","x":617,"y":797,"w":897,"h":2,"c":"#dae4ee"}
+    ]},
+    {"id":42,"name":"대구공장 생산 설비","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  FACILITIES & EQUIPMENT","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"대구공장 생산 설비","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":187,"w":370,"h":193,"src":"42-45","fit":"cover"},
+      {"k":"i","x":86,"y":392,"w":370,"h":193,"src":"42-46","fit":"cover"},
+      {"k":"i","x":86,"y":597,"w":370,"h":193,"src":"42-47","fit":"cover"},
+      {"k":"r","x":498,"y":187,"w":1016,"h":49.55,"c":"#0b2341"},
+      {"k":"t","x":513,"y":188,"w":112.24,"h":47.55,"t":"공정","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":188,"w":478,"h":47.55,"t":"설비명·모델","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":188,"w":224,"h":47.55,"t":"제조사","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":188,"w":81.76,"h":47.55,"t":"수량","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":237.55,"w":112.24,"h":40.19,"t":"절단","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":237.55,"w":478,"h":40.19,"t":"BAND SAW HA-250","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":237.55,"w":224,"h":40.19,"t":"AMADA","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":237.55,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":278.74,"w":1016,"h":42.19,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":279.74,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":279.74,"w":478,"h":40.19,"t":"MILLING 2","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":279.74,"w":224,"h":40.19,"t":"KI-HEUNG","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":279.74,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":321.93,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":321.93,"w":478,"h":40.19,"t":"MILLING 5","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":321.93,"w":224,"h":40.19,"t":"KI-HEUNG","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":321.93,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":363.11,"w":1016,"h":42.19,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":364.11,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":364.11,"w":478,"h":40.19,"t":"MCT MYNX-7500 (V)","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":364.11,"w":224,"h":40.19,"t":"DOOSAN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":364.11,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":406.3,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":406.3,"w":478,"h":40.19,"t":"CNC LYNX-220A (6″)","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":406.3,"w":224,"h":40.19,"t":"DOOSAN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":406.3,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":447.49,"w":1016,"h":42.19,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":448.49,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":448.49,"w":478,"h":40.19,"t":"CNC LYNX-220C (8″)","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":448.49,"w":224,"h":40.19,"t":"DOOSAN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":448.49,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":490.68,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":490.68,"w":478,"h":40.19,"t":"CNC LYNX-220D (12″)","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":490.68,"w":224,"h":40.19,"t":"DOOSAN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":490.68,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":531.87,"w":1016,"h":42.19,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":532.87,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":532.87,"w":478,"h":40.19,"t":"LATHE (NARA 2009) 6","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":532.87,"w":224,"h":40.19,"t":"—","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":532.87,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":575.06,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":575.06,"w":478,"h":40.19,"t":"LATHE (720×3000) 12","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":575.06,"w":224,"h":40.19,"t":"WHA-CHEON","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":575.06,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":616.25,"w":1016,"h":42.19,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":617.25,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":617.25,"w":478,"h":40.19,"t":"AUTO LATHE XP 16S","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":617.25,"w":224,"h":40.19,"t":"HAN-WHA","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":617.25,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":659.43,"w":112.24,"h":40.19,"t":"가공","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":659.43,"w":478,"h":40.19,"t":"RADIAL DR-2.0 (2000)","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":659.43,"w":224,"h":40.19,"t":"BONG-SIN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":659.43,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":700.62,"w":1016,"h":42.19,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":701.62,"w":112.24,"h":40.19,"t":"사출","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":701.62,"w":478,"h":40.19,"t":"INJECTION MOLDING M/C NT2-110","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":701.62,"w":224,"h":40.19,"t":"WOO-JIN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":701.62,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":743.81,"w":112.24,"h":40.19,"t":"호닝","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":655.24,"y":743.81,"w":478,"h":40.19,"t":"SUPER LAPPING (SL5-0005)","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1163.24,"y":743.81,"w":224,"h":40.19,"t":"TOYO","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1417.24,"y":743.81,"w":81.76,"h":40.19,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":785,"w":1016,"h":2,"c":"#dae4ee"}
+    ]},
+    {"id":43,"name":"대구공장 측정 장비","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  FACILITIES & EQUIPMENT","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"대구공장 측정 장비","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":187,"w":370,"h":193,"src":"43-45","fit":"cover"},
+      {"k":"i","x":86,"y":392,"w":370,"h":193,"src":"43-46","fit":"cover"},
+      {"k":"i","x":86,"y":597,"w":370,"h":193,"src":"43-47","fit":"cover"},
+      {"k":"r","x":498,"y":187,"w":1016,"h":53.36,"c":"#0b2341"},
+      {"k":"t","x":513,"y":188,"w":335.76,"h":51.36,"t":"장비","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":188,"w":274.8,"h":51.36,"t":"모델","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":188,"w":213.84,"h":51.36,"t":"제조사","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":188,"w":71.6,"h":51.36,"t":"수량","z":21,"b":650,"c":"#ffffff","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":241.36,"w":335.76,"h":43.39,"t":"ENDOSCOPE","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":241.36,"w":274.8,"h":43.39,"t":"DLS100HD","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":241.36,"w":213.84,"h":43.39,"t":"NIPPON DENSAN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":241.36,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":285.75,"w":1016,"h":45.39,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":286.75,"w":335.76,"h":43.39,"t":"OIL CONTAMINATION","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":286.75,"w":274.8,"h":43.39,"t":"PARKER LASER CM20","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":286.75,"w":213.84,"h":43.39,"t":"PARKER","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":286.75,"w":71.6,"h":43.39,"t":"2","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":332.13,"w":335.76,"h":43.39,"t":"NOISE METER","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":332.13,"w":274.8,"h":43.39,"t":"LA-210","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":332.13,"w":213.84,"h":43.39,"t":"ONO SOKKI","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":332.13,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":376.52,"w":1016,"h":45.39,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":377.52,"w":335.76,"h":43.39,"t":"CALIBRATOR","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":377.52,"w":274.8,"h":43.39,"t":"CLEARLINE2","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":377.52,"w":213.84,"h":43.39,"t":"MERCER","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":377.52,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":422.91,"w":335.76,"h":43.39,"t":"ROUNDNESS METER","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":422.91,"w":274.8,"h":43.39,"t":"RONDCOM54SD3","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":422.91,"w":213.84,"h":43.39,"t":"TOKYO SEIMITSU","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":422.91,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":467.29,"w":1016,"h":45.39,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":468.29,"w":335.76,"h":43.39,"t":"ROUGHNESS METER","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":468.29,"w":274.8,"h":43.39,"t":"SURFCOM1800GH-13","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":468.29,"w":213.84,"h":43.39,"t":"TOKYO SEIMITSU","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":468.29,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":513.68,"w":335.76,"h":43.39,"t":"HARDNESS METER","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":513.68,"w":274.8,"h":43.39,"t":"ARK","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":513.68,"w":213.84,"h":43.39,"t":"AKSHI","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":513.68,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":558.07,"w":1016,"h":45.39,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":559.07,"w":335.76,"h":43.39,"t":"PRECISION PROJECTOR","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":559.07,"w":274.8,"h":43.39,"t":"PJ-A3000(302-701D)","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":559.07,"w":213.84,"h":43.39,"t":"MITUTOYO","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":559.07,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":604.45,"w":335.76,"h":43.39,"t":"VALVE PERFORMANCE METER","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":604.45,"w":274.8,"h":43.39,"t":"MULTI5050","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":604.45,"w":213.84,"h":43.39,"t":"HYDRO TECHIX","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":604.45,"w":71.6,"h":43.39,"t":"2","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":648.84,"w":1016,"h":45.39,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":649.84,"w":335.76,"h":43.39,"t":"OSCILLOSCOPE","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":649.84,"w":274.8,"h":43.39,"t":"DL750","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":649.84,"w":213.84,"h":43.39,"t":"YOKOKAWA","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":649.84,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":695.23,"w":335.76,"h":43.39,"t":"MICROSCOPE","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":695.23,"w":274.8,"h":43.39,"t":"SMZ800","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":695.23,"w":213.84,"h":43.39,"t":"NIKON","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":695.23,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":739.61,"w":1016,"h":45.39,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":740.61,"w":335.76,"h":43.39,"t":"3D MEASURING INSTRUMENT","z":21,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":878.76,"y":740.61,"w":274.8,"h":43.39,"t":"SIGMA7106N","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1183.56,"y":740.61,"w":213.84,"h":43.39,"t":"DEK-IN","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1427.4,"y":740.61,"w":71.6,"h":43.39,"t":"1","z":21,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":785,"w":1016,"h":2,"c":"#dae4ee"}
+    ]},
+    {"id":44,"name":"발안공장 보유 설비","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"03  /  FACILITIES & EQUIPMENT","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"발안공장 보유 설비","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"주요 생산품 및 설비","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":86,"y":187,"w":370,"h":598,"src":"balan","fit":"contain"},
+      {"k":"r","x":498,"y":187,"w":1016,"h":58,"c":"#0b2341"},
+      {"k":"t","x":513,"y":188,"w":132.56,"h":56,"t":"공정","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":188,"w":467.84,"h":56,"t":"설비명·규격","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":188,"w":203.68,"h":56,"t":"제조사","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":188,"w":91.92,"h":56,"t":"수량","z":22,"b":650,"c":"#ffffff","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":246,"w":132.56,"h":75.14,"t":"절삭","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":246,"w":467.84,"h":75.14,"t":"MCT 8호기 (H) 2팔레트","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":246,"w":203.68,"h":75.14,"t":"DOOSAN","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":246,"w":91.92,"h":75.14,"t":"1","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":322.14,"w":1016,"h":77.14,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":323.14,"w":132.56,"h":75.14,"t":"절삭","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":323.14,"w":467.84,"h":75.14,"t":"MCT 6호기 (H) 6팔레트","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":323.14,"w":203.68,"h":75.14,"t":"DOOSAN","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":323.14,"w":91.92,"h":75.14,"t":"1","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":400.29,"w":132.56,"h":75.14,"t":"절삭","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":400.29,"w":467.84,"h":75.14,"t":"MCT 5호기 (H) 2팔레트","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":400.29,"w":203.68,"h":75.14,"t":"DOOSAN","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":400.29,"w":91.92,"h":75.14,"t":"1","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":476.43,"w":1016,"h":77.14,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":477.43,"w":132.56,"h":75.14,"t":"절삭","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":477.43,"w":467.84,"h":75.14,"t":"RADIAL NRD-1600","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":477.43,"w":203.68,"h":75.14,"t":"봉신","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":477.43,"w":91.92,"h":75.14,"t":"2","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":554.57,"w":132.56,"h":75.14,"t":"절삭","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":554.57,"w":467.84,"h":75.14,"t":"RADIAL NRD-2000","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":554.57,"w":203.68,"h":75.14,"t":"봉신","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":554.57,"w":91.92,"h":75.14,"t":"1","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":630.71,"w":1016,"h":77.14,"c":"#f2f6fa"},
+      {"k":"t","x":513,"y":631.71,"w":132.56,"h":75.14,"t":"연삭","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":631.71,"w":467.84,"h":75.14,"t":"평면 연삭기","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":631.71,"w":203.68,"h":75.14,"t":"HITACHI","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":631.71,"w":91.92,"h":75.14,"t":"1","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"t","x":513,"y":708.86,"w":132.56,"h":75.14,"t":"연삭","z":24,"b":650,"c":"#0b2341","lh":1.21,"align":"left"},
+      {"k":"t","x":675.56,"y":708.86,"w":467.84,"h":75.14,"t":"평면연삭기 (YGS-1670A)","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1173.4,"y":708.86,"w":203.68,"h":75.14,"t":"봉신","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"left"},
+      {"k":"t","x":1407.08,"y":708.86,"w":91.92,"h":75.14,"t":"1","z":24,"b":500,"c":"#31465e","lh":1.21,"align":"center"},
+      {"k":"r","x":498,"y":785,"w":1016,"h":2,"c":"#dae4ee"}
+    ]},
+    {"id":45,"name":"인증서 및 수상 내역","bg":"#051a34","items":[
+      {"k":"i","x":420,"y":0,"w":1180,"h":900,"src":"43-46","fit":"cover","effect":"tint","decor":true},
+      {"k":"art","x":0,"y":0,"w":1600,"h":900,"style":"chapter"},
+      {"k":"i","x":88,"y":65,"w":198,"h":42.97,"src":"logo","fit":"contain","effect":"white","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":88,"y":227,"w":880,"h":54,"t":"SECTION    /    04","z":24,"b":700,"c":"#54dcff","ls":3},
+      {"k":"t","x":82,"y":303,"w":1230,"h":145,"t":"인증서 및 수상 내역","z":95,"b":800,"c":"#ffffff","main":true},
+      {"k":"r","x":90,"y":525,"w":640,"h":1,"c":"#ffffff77"},
+      {"k":"t","x":90,"y":546,"w":310,"h":52,"t":"특허","z":29,"b":550,"c":"#ffffff","jump":46},
+      {"k":"t","x":445,"y":546,"w":310,"h":52,"t":"인증서","z":29,"b":550,"c":"#ffffff","jump":47},
+      {"k":"t","x":90,"y":606,"w":310,"h":52,"t":"수상 내역","z":29,"b":550,"c":"#ffffff","jump":48},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#ffffff55"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#bfd1e6"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"04     /     인증서 및 수상 내역","z":18,"b":550,"c":"#bfd1e6","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#ffffff","align":"right","auto":"number"}
+    ]},
+    {"id":46,"name":"주요 특허","bg":"#f2f6fa","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"04  /  INTELLECTUAL PROPERTY","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"주요 특허","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"인증서 및 수상 내역","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":163,"y":178,"w":175,"h":245,"src":"46-12","fit":"contain","effect":"paper","alt":"10-1110016  ·  Valve"},
+      {"k":"t","x":83,"y":429,"w":335,"h":44,"t":"10-1110016  ·  Valve","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":526,"y":178,"w":175,"h":245,"src":"46-13","fit":"contain","effect":"paper","alt":"10-1110287  ·  Spool"},
+      {"k":"t","x":446,"y":429,"w":335,"h":44,"t":"10-1110287  ·  Spool","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":889,"y":178,"w":175,"h":245,"src":"46-14","fit":"contain","effect":"paper","alt":"10-1110280  ·  Valve"},
+      {"k":"t","x":809,"y":429,"w":335,"h":44,"t":"10-1110280  ·  Valve","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":1252,"y":178,"w":175,"h":245,"src":"46-19","fit":"contain","effect":"paper","alt":"10-2278653  ·  Valve"},
+      {"k":"t","x":1172,"y":429,"w":335,"h":44,"t":"10-2278653  ·  Valve","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":163,"y":501,"w":175,"h":245,"src":"46-6","fit":"contain","effect":"paper","alt":"10-1483457  ·  Pump"},
+      {"k":"t","x":83,"y":752,"w":335,"h":44,"t":"10-1483457  ·  Pump","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":526,"y":501,"w":175,"h":245,"src":"46-20","fit":"contain","effect":"paper","alt":"10-2521601  ·  Piston"},
+      {"k":"t","x":446,"y":752,"w":335,"h":44,"t":"10-2521601  ·  Piston","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":889,"y":501,"w":175,"h":245,"src":"46-21","fit":"contain","effect":"paper","alt":"10-2591924  ·  Power Clutch"},
+      {"k":"t","x":809,"y":752,"w":335,"h":44,"t":"10-2591924  ·  Power Clutch","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":1252,"y":501,"w":175,"h":245,"src":"46-18","fit":"contain","effect":"paper","alt":"10-2521615  ·  Pump"},
+      {"k":"t","x":1172,"y":752,"w":335,"h":44,"t":"10-2521615  ·  Pump","z":21,"b":650,"c":"#0b2341","align":"center"}
+    ]},
+    {"id":47,"name":"주요 인증서와 등록증","bg":"#f2f6fa","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"04  /  CERTIFICATES","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"주요 인증서와 등록증","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"인증서 및 수상 내역","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"i","x":163,"y":178,"w":175,"h":245,"src":"47-10","fit":"contain","effect":"paper","alt":"ISO 9001"},
+      {"k":"t","x":83,"y":429,"w":335,"h":44,"t":"ISO 9001","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":526,"y":178,"w":175,"h":245,"src":"47-17","fit":"contain","effect":"paper","alt":"건설업 등록증 (기계설비)"},
+      {"k":"t","x":446,"y":429,"w":335,"h":44,"t":"건설업 등록증 (기계설비)","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":889,"y":178,"w":175,"h":245,"src":"47-12","fit":"contain","effect":"paper","alt":"기업부설연구소 인정서"},
+      {"k":"t","x":809,"y":429,"w":335,"h":44,"t":"기업부설연구소 인정서","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":1252,"y":178,"w":175,"h":245,"src":"47-15","fit":"contain","effect":"paper","alt":"이노비즈 인증서"},
+      {"k":"t","x":1172,"y":429,"w":335,"h":44,"t":"이노비즈 인증서","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":163,"y":501,"w":175,"h":245,"src":"47-5","fit":"contain","effect":"paper","alt":"DNV 방폭인증서"},
+      {"k":"t","x":83,"y":752,"w":335,"h":44,"t":"DNV 방폭인증서","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":526,"y":501,"w":175,"h":245,"src":"47-6","fit":"contain","effect":"paper","alt":"ATEX 방폭인증서"},
+      {"k":"t","x":446,"y":752,"w":335,"h":44,"t":"ATEX 방폭인증서","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":889,"y":501,"w":175,"h":245,"src":"47-7","fit":"contain","effect":"paper","alt":"소재·부품·장비 전문기업 확인서"},
+      {"k":"t","x":809,"y":752,"w":335,"h":44,"t":"소재·부품·장비 전문기업 확인서","z":21,"b":650,"c":"#0b2341","align":"center"},
+      {"k":"i","x":1252,"y":501,"w":175,"h":245,"src":"47-9","fit":"contain","effect":"paper","alt":"ESG 우수 중소기업 확인서"},
+      {"k":"t","x":1172,"y":752,"w":335,"h":44,"t":"ESG 우수 중소기업 확인서","z":21,"b":650,"c":"#0b2341","align":"center"}
+    ]},
+    {"id":48,"name":"주요 수상 내역  2006 – 2022","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"04  /  AWARDS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"주요 수상 내역  2006 – 2022","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"인증서 및 수상 내역","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"r","x":86,"y":192,"w":687,"h":2,"c":"#075ccf"},
+      {"k":"t","x":86,"y":192,"w":123,"h":51,"t":"2006.04","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":192,"w":550,"h":51,"t":"과학의 날 과학기술부장관 표창","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":243,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":243,"w":123,"h":51,"t":"2008.05","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":243,"w":550,"h":51,"t":"과학의 날 국무총리 표창","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":294,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":294,"w":123,"h":51,"t":"2011.09","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":294,"w":550,"h":51,"t":"국가생산성대상 지식경제부장관 표창","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":345,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":345,"w":123,"h":51,"t":"2011.09","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":345,"w":550,"h":51,"t":"국가생산성대상 생산성 향상 우수기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":396,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":396,"w":123,"h":51,"t":"2012.09","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":396,"w":550,"h":51,"t":"취업하고 싶은 기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":447,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":447,"w":123,"h":51,"t":"2012.10","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":447,"w":550,"h":51,"t":"대한민국 일하기 좋은 100대 기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":498,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":498,"w":123,"h":51,"t":"2013.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":498,"w":550,"h":51,"t":"대한민국 지식경영인 대상","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":549,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":549,"w":123,"h":51,"t":"2013.05","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":549,"w":550,"h":51,"t":"일하기 좋은 우수기업 100선 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":600,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":600,"w":123,"h":51,"t":"2013.09","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":600,"w":550,"h":51,"t":"2013년 취업하고 싶은 기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":651,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":651,"w":123,"h":51,"t":"2014.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":651,"w":550,"h":51,"t":"고용노동부 지정 강소기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":702,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":702,"w":123,"h":51,"t":"2014.09","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":702,"w":550,"h":51,"t":"국가생산성대상 산업포장 수훈","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":86,"y":753,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":753,"w":123,"h":51,"t":"2014.12","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":219,"y":753,"w":550,"h":51,"t":"대한민국 신성장 경영대상 특별상 수상","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":192,"w":687,"h":2,"c":"#075ccf"},
+      {"k":"t","x":825,"y":192,"w":123,"h":51,"t":"2015.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":192,"w":550,"h":51,"t":"2014년 우리지역 일하기 좋은 기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":243,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":243,"w":123,"h":51,"t":"2015.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":243,"w":550,"h":51,"t":"2015년 고용노동부 지정 강소기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":294,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":294,"w":123,"h":51,"t":"2016.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":294,"w":550,"h":51,"t":"2015년 우리지역 일하기 좋은 기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":345,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":345,"w":123,"h":51,"t":"2016.04","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":345,"w":550,"h":51,"t":"2016년 청년친화 강소기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":396,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":396,"w":123,"h":51,"t":"2016.11","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":396,"w":550,"h":51,"t":"인재육성형 중소기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":447,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":447,"w":123,"h":51,"t":"2017.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":447,"w":550,"h":51,"t":"2016년 우리지역 일하기 좋은 기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":498,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":498,"w":123,"h":51,"t":"2017.07","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":498,"w":550,"h":51,"t":"고용친화 대표기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":549,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":549,"w":123,"h":51,"t":"2020.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":549,"w":550,"h":51,"t":"2020년 청년친화 강소기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":600,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":600,"w":123,"h":51,"t":"2021.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":600,"w":550,"h":51,"t":"2021년 청년친화 강소기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":651,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":651,"w":123,"h":51,"t":"2021.07","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":651,"w":550,"h":51,"t":"소재·부품·장비 전문기업 선정","z":23,"b":520,"c":"#0b2341"},
+      {"k":"r","x":825,"y":702,"w":687,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":825,"y":702,"w":123,"h":51,"t":"2022.01","z":21,"b":740,"c":"#075ccf"},
+      {"k":"t","x":958,"y":702,"w":550,"h":51,"t":"2022년 청년친화 강소기업 선정","z":23,"b":520,"c":"#0b2341"}
+    ]},
+    {"id":49,"name":"주요 수상 내역  2023 – 2026","bg":"#ffffff","items":[
+      {"k":"r","x":86,"y":54,"w":40,"h":5,"c":"#075ccf"},
+      {"k":"t","x":143,"y":38,"w":1110,"h":36,"t":"04  /  AWARDS","z":19,"b":700,"c":"#075ccf","ls":2},
+      {"k":"t","x":83,"y":82,"w":1250,"h":82,"t":"주요 수상 내역  2023 – 2026","z":56,"b":800,"c":"#0b2341","main":true},
+      {"k":"i","x":1366,"y":65,"w":146,"h":31.68,"src":"logo","fit":"contain","effect":"","decor":true,"alt":"TOKIMEC"},
+      {"k":"r","x":86,"y":825,"w":1428,"h":1,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":839,"w":540,"h":32,"t":"한국도키멕주식회사","z":18,"b":650,"c":"#61758b"},
+      {"k":"t","x":690,"y":839,"w":680,"h":32,"t":"인증서 및 수상 내역","z":18,"b":550,"c":"#61758b","align":"right"},
+      {"k":"t","x":1414,"y":835,"w":100,"h":38,"t":"","z":22,"b":750,"c":"#0b2341","align":"right","auto":"number"},
+      {"k":"r","x":86,"y":209,"w":1428,"h":2,"c":"#0b2341"},
+      {"k":"t","x":86,"y":209,"w":321,"h":114,"t":"2023.01","z":43,"b":780,"c":"#075ccf"},
+      {"k":"t","x":425,"y":209,"w":1085,"h":114,"t":"청년친화 강소기업 선정","z":35,"b":630,"c":"#0b2341"},
+      {"k":"r","x":86,"y":323,"w":1428,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":323,"w":321,"h":114,"t":"2024.01","z":43,"b":780,"c":"#075ccf"},
+      {"k":"t","x":425,"y":323,"w":1085,"h":114,"t":"청년친화 강소기업 선정","z":35,"b":630,"c":"#0b2341"},
+      {"k":"r","x":86,"y":437,"w":1428,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":437,"w":321,"h":114,"t":"2024.11","z":43,"b":780,"c":"#075ccf"},
+      {"k":"t","x":425,"y":437,"w":1085,"h":114,"t":"중소기업 기술경영혁신대전 국무총리 표창 수상","z":35,"b":630,"c":"#0b2341"},
+      {"k":"r","x":86,"y":551,"w":1428,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":551,"w":321,"h":114,"t":"2025.01","z":43,"b":780,"c":"#075ccf"},
+      {"k":"t","x":425,"y":551,"w":1085,"h":114,"t":"ESG 우수 중소기업 선정","z":35,"b":630,"c":"#0b2341"},
+      {"k":"r","x":86,"y":665,"w":1428,"h":2,"c":"#dae4ee"},
+      {"k":"t","x":86,"y":665,"w":321,"h":114,"t":"2026.09","z":43,"b":780,"c":"#075ccf"},
+      {"k":"t","x":425,"y":665,"w":1085,"h":114,"t":"기술개발인의 날 우수연구자상 수상","z":35,"b":630,"c":"#0b2341"}
+    ]},
+    {"id":50,"name":"문의 안내","bg":"#051a34","items":[
+      {"k":"i","x":0,"y":0,"w":1600,"h":900,"src":"14e","fit":"cover","effect":"steel","decor":true},
+      {"k":"art","x":0,"y":0,"w":1600,"h":900,"style":"closing"},
+      {"k":"i","x":96,"y":73,"w":223,"h":48.39,"src":"logo","fit":"contain","effect":"white","decor":true,"alt":"TOKIMEC"},
+      {"k":"t","x":92,"y":236,"w":1090,"h":170,"t":"감사합니다","z":115,"b":800,"c":"#ffffff","ls":-4},
+      {"k":"t","x":97,"y":421,"w":970,"h":74,"t":"Creating The New World","z":39,"b":450,"c":"#a3dfff"},
+      {"k":"r","x":98,"y":593,"w":1400,"h":1,"c":"#ffffff66"},
+      {"k":"t","x":98,"y":637,"w":840,"h":61,"t":"한국도키멕주식회사","z":34,"b":720,"c":"#ffffff"},
+      {"k":"t","x":98,"y":711,"w":840,"h":50,"t":"서울특별시 영등포구 선유로 70, 우리벤처타운 803호","z":26,"b":480,"c":"#d0e3f8"},
+      {"k":"t","x":957,"y":638,"w":544,"h":58,"t":"070-7123-4624","z":35,"b":660,"c":"#ffffff","align":"right","url":"tel:07071234624"},
+      {"k":"t","x":957,"y":709,"w":544,"h":56,"t":"www.tokimec.co.kr","z":30,"b":520,"c":"#54dcff","align":"right","url":"https://www.tokimec.co.kr"},
+      {"k":"t","x":98,"y":820,"w":950,"h":40,"t":"Copyright 2024. Tokimec Korea. All rights reserved.","z":18,"b":400,"c":"#b3c4dc"}
+    ]}
+  ],
+  "assets": {
+    "12-1": "./company-profile/12-1.webp",
+    "14a": "./company-profile/14a.webp",
+    "14b": "./company-profile/14b.webp",
+    "14c": "./company-profile/14c.webp",
+    "14d": "./company-profile/14d.webp",
+    "14e": "./company-profile/14e.webp",
+    "14f": "./company-profile/14f.webp",
+    "15b": "./company-profile/15b.webp",
+    "16-2": "./company-profile/16-2.webp",
+    "16a": "./company-profile/16a.webp",
+    "16b": "./company-profile/16b.webp",
+    "16c": "./company-profile/16c.webp",
+    "16d": "./company-profile/16d.webp",
+    "17-1": "./company-profile/17-1.webp",
+    "17-2": "./company-profile/17-2.webp",
+    "17-3": "./company-profile/17-3.webp",
+    "17-5": "./company-profile/17-5.webp",
+    "18-3": "./company-profile/18-3.webp",
+    "19-1": "./company-profile/19-1.webp",
+    "19-2": "./company-profile/19-2.webp",
+    "19-3": "./company-profile/19-3.webp",
+    "19-4": "./company-profile/19-4.webp",
+    "19-5": "./company-profile/19-5.webp",
+    "19-6": "./company-profile/19-6.webp",
+    "20-1": "./company-profile/20-1.webp",
+    "20-4": "./company-profile/20-4.webp",
+    "20-5": "./company-profile/20-5.webp",
+    "23-2": "./company-profile/23-2.webp",
+    "23-4": "./company-profile/23-4.webp",
+    "24-1": "./company-profile/24-1.webp",
+    "24-2": "./company-profile/24-2.webp",
+    "25-1": "./company-profile/25-1.webp",
+    "25-2": "./company-profile/25-2.webp",
+    "26-1": "./company-profile/26-1.webp",
+    "26-2": "./company-profile/26-2.webp",
+    "26-3": "./company-profile/26-3.webp",
+    "27-1": "./company-profile/27-1.webp",
+    "27-2": "./company-profile/27-2.webp",
+    "27detail": "./company-profile/27detail.webp",
+    "28-2": "./company-profile/28-2.webp",
+    "28p": "./company-profile/28p.webp",
+    "29-1": "./company-profile/29-1.webp",
+    "30p": "./company-profile/30p.webp",
+    "30ship": "./company-profile/30ship.webp",
+    "31-1": "./company-profile/31-1.webp",
+    "32-2": "./company-profile/32-2.webp",
+    "32p": "./company-profile/32p.webp",
+    "33-1": "./company-profile/33-1.webp",
+    "34-2": "./company-profile/34-2.webp",
+    "34p": "./company-profile/34p.webp",
+    "35-1": "./company-profile/35-1.webp",
+    "36-4": "./company-profile/36-4.webp",
+    "36p": "./company-profile/36p.webp",
+    "37-1": "./company-profile/37-1.webp",
+    "38-2": "./company-profile/38-2.webp",
+    "38p": "./company-profile/38p.webp",
+    "39-1": "./company-profile/39-1.webp",
+    "4-3": "./company-profile/4-3.webp",
+    "42-45": "./company-profile/42-45.webp",
+    "42-46": "./company-profile/42-46.webp",
+    "42-47": "./company-profile/42-47.webp",
+    "43-45": "./company-profile/43-45.webp",
+    "43-46": "./company-profile/43-46.webp",
+    "43-47": "./company-profile/43-47.webp",
+    "46-12": "./company-profile/46-12.webp",
+    "46-13": "./company-profile/46-13.webp",
+    "46-14": "./company-profile/46-14.webp",
+    "46-18": "./company-profile/46-18.webp",
+    "46-19": "./company-profile/46-19.webp",
+    "46-20": "./company-profile/46-20.webp",
+    "46-21": "./company-profile/46-21.webp",
+    "46-6": "./company-profile/46-6.webp",
+    "47-10": "./company-profile/47-10.webp",
+    "47-12": "./company-profile/47-12.webp",
+    "47-15": "./company-profile/47-15.webp",
+    "47-17": "./company-profile/47-17.webp",
+    "47-5": "./company-profile/47-5.webp",
+    "47-6": "./company-profile/47-6.webp",
+    "47-7": "./company-profile/47-7.webp",
+    "47-9": "./company-profile/47-9.webp",
+    "8-1": "./company-profile/8-1.webp",
+    "8-10": "./company-profile/8-10.webp",
+    "8-11": "./company-profile/8-11.webp",
+    "8-12": "./company-profile/8-12.webp",
+    "8-13": "./company-profile/8-13.webp",
+    "8-14": "./company-profile/8-14.webp",
+    "8-15": "./company-profile/8-15.webp",
+    "8-16": "./company-profile/8-16.webp",
+    "8-17": "./company-profile/8-17.webp",
+    "8-18": "./company-profile/8-18.webp",
+    "8-19": "./company-profile/8-19.webp",
+    "8-2": "./company-profile/8-2.webp",
+    "8-4": "./company-profile/8-4.webp",
+    "8-5": "./company-profile/8-5.webp",
+    "8-6": "./company-profile/8-6.webp",
+    "8-7": "./company-profile/8-7.webp",
+    "8-8": "./company-profile/8-8.webp",
+    "balan": "./company-profile/balan.webp",
+    "building": "./company-profile/building.webp",
+    "logo": "./company-profile/logo.webp",
+    "map": "./company-profile/map.webp",
+    "robot": "./company-profile/robot.webp",
+    "tuf40": "./company-profile/tuf40.webp",
+    "tuf41": "./company-profile/tuf41.webp"
+  }
+}
+</script>
+<script id="viewer">
+'use strict';
+const $=(s,root=document)=>root.querySelector(s), all=(s,root=document)=>Array.from(root.querySelectorAll(s));
+const el=(tag,cn='',txt='')=>{const e=document.createElement(tag);e.className=cn;if(txt)e.textContent=txt;return e};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), fmt=n=>String(n).padStart(2,'0');
+const model=JSON.parse($('#profile').textContent), assets=model.assets;
+let pages=model.pages,pos=0,scale=1,locked=false;
+const current=()=>pages[pos], heading=s=>s.items.find(o=>o.main)?.t||s.name;
+const paths={
+ grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+ prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',close:'M6 6l12 12M18 6L6 18',
+ back:'M20 12H4m7-7-7 7 7 7',
+ play:'M3 3h18v13H3z M12 16v5 M8 21h8 M10 7l5 2.5-5 2.5z',
+ stop:'M4 4h16v16H4z M9 9h6v6H9z',plus:'M5 12h14M12 5v14',minus:'M5 12h14',
+ fit:'M8 3H3v5 M16 3h5v5 M3 16v5h5 M16 21h5v-5'
+};
+const icon=name=>'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[name]+'"/></svg>';
+function button(id,ico,label,short=false,cls=''){
+ return '<button type="button" class="'+cls+'" id="'+id+'" aria-label="'+label+'" title="'+label+'">'+(ico?icon(ico):'')+(short?'':'<span>'+label+'</span>')+'</button>'
+}
+document.body.insertAdjacentHTML('beforeend',
+ '<main id="shell"><section id="stage" aria-label="슬라이드"><div id="frame"></div></section>'+
+ '<nav id="nav"><div><a id="back" href="./index.html" title="제품 목록으로 돌아가기">'+icon('back')+'뒤로가기</a><i class="divider"></i><span id="here" aria-live="polite"></span></div>'+
+ '<div>'+button('prev','prev','이전 페이지',true)+'<button class="pg" id="counter" title="페이지 선택"></button>'+button('next','next','다음 페이지',true)+'</div>'+
+ '<div class="tools">'+button('list','grid','전체 보기')+button('play','play','발표 시작',false,'primary')+'</div><div id="meter"><b></b></div></nav></main>'+
+ '<aside id="pane" hidden><header><strong>전체 페이지</strong><input type="search" id="find" placeholder="페이지 번호 또는 내용 검색" aria-label="페이지 번호 또는 내용 검색">'+button('closeList','close','닫기',true)+'</header><section id="tiles"></section></aside>'+
+ '<div id="zoom" role="dialog" aria-label="이미지 확대" hidden><div class="light"><img alt=""></div><footer><span></span>'+button('minus','minus','축소',true)+button('fit','fit','화면에 맞춤',true)+button('plus','plus','확대',true)+button('closeZoom','close','닫기')+'</footer></div>'+
+ '<div id="message" role="status" hidden></div>');
+const frame=$('#frame'),stage=$('#stage'),shell=$('#shell'),pane=$('#pane'),zoom=$('#zoom');
+let tipTimer;
+function toast(s){const m=$('#message');m.textContent=s;m.hidden=false;clearTimeout(tipTimer);tipTimer=setTimeout(()=>m.hidden=true,3000)}
+function gauge(){
+ let marks='';
+ for(let a=0;a<360;a+=2){
+    marks+='<path transform="rotate('+a+' 1132 446)" d="M1132 93v'+(a%30===0?25:a%10===0?14:6)+'" opacity="'+(a%10===0?.9:.47)+'"/>';
+ }
+ return '<svg viewBox="0 0 1600 900" fill="none" stroke="#b8eaff" stroke-width="1.4"><g opacity=".49">'+
+ '<circle cx="1132" cy="446" r="320" opacity=".52"/><circle cx="1132" cy="446" r="375" opacity=".65"/><g class="spin">'+marks+'</g>'+
+ '<path d="M716 446h150m530 0h151M1132 34v125m0 572v129M1113 446h38m-19-19v38" opacity=".8" />'+
+ '<path d="M882 254l54 54m396 296l48 48M882 638l54-54m396-296l48-48" opacity=".45"/>'+
+ '<path d="M790 292A375 375 0 0 1 998 96M1485 573A375 375 0 0 1 1356 747" stroke-width="4" stroke="#50daff"/>'+
+ '<g fill="#75e2ff"><circle cx="812" cy="446" r="5"/><circle cx="1452" cy="446" r="5"/><circle cx="1132" cy="126" r="5"/></g></g></svg>'
+}
+function geometry(d,o){Object.assign(d.style,{left:o.x+'px',top:o.y+'px',width:o.w+'px',height:o.h+'px'})}
+function apply(d,o,index){
+ geometry(d,o);d.style.borderRadius=(o.radius||0)+'px';
+ d.style.opacity=o.opacity??1;
+ if(o.k==='t'){
+   Object.assign(d.style,{fontSize:o.z+'px',fontWeight:o.b,color:o.c,textAlign:o.align||'left',lineHeight:o.lh||1.22,
+      background:o.fill||'transparent',justifyContent:o.v==='top'?'flex-start':'center',letterSpacing:o.ls!=null?o.ls+'px':''});
+   let span=d.firstChild||d.appendChild(el('span'));
+   if(o.vertical){span.style.writingMode='vertical-rl';span.style.textOrientation='upright';span.style.height='100%';span.style.width='auto';d.style.alignItems='center'}
+   if(document.activeElement!==span)span.textContent=o.auto==='number'?fmt(index+1):o.t;
+ }else if(o.k==='i'){
+   d.className='obj i '+(o.effect||'');
+   let img=d.firstChild||d.appendChild(el('img'));
+   if(img.dataset.img!==o.src){img.src=assets[o.src];img.dataset.img=o.src}
+   img.alt=o.alt||'';img.draggable=false;
+   let anchor=(o.px??50)+'% '+(o.py??50)+'%';
+   Object.assign(img.style,{objectFit:o.fit,objectPosition:anchor,transformOrigin:anchor,transform:'scale('+(o.zoom||1)+')'});
+ }else if(o.k==='r'){d.style.background=o.c}
+ else if(o.k==='dash'){d.style.background='repeating-linear-gradient('+(o.w>o.h?'90deg':'0deg')+','+o.c+' 0 7px,transparent 7px 12px)'}
+ else if(o.k==='art'){d.className='obj art '+o.style;if(o.style==='cover')d.innerHTML=gauge()}
+}
+function fitText(d,o){
+ if(o.k!=='t'||document.activeElement===d.firstChild)return;
+ d.style.fontSize=o.z+'px';
+ const s=d.firstChild,over=()=>s.scrollHeight>Math.round(o.h)+1||s.scrollWidth>Math.round(o.w)+1;
+ if(!over())return;
+ let lo=1,hi=o.z;
+ while(hi-lo>.35){
+  const mid=(hi+lo)/2;d.style.fontSize=mid+'px';
+  if(over())hi=mid;else lo=mid
+ }
+ d.style.fontSize=lo+'px'
+}
+function fitBoard(b,s){all('.obj.t',b).forEach(d=>fitText(d,s.items[+d.dataset.n]))}
+function draw(parent,s,index,mode){
+ const b=el('div','board');b.style.background=s.bg;
+ s.items.forEach((o,j)=>{
+   const d=el('div','obj '+o.k);d.dataset.n=j;apply(d,o,index);
+   if(mode==='view'){
+    let go=null;
+    if(o.jump&&pages.some(p=>p.id===o.jump))go=()=>show(pages.findIndex(p=>p.id===o.jump));
+    if(o.url&&/^(https:\/\/|tel:)/i.test(o.url))go=()=>window.open(o.url,'_blank','noopener,noreferrer');
+    if(go){d.classList.add('go');d.tabIndex=0;d.setAttribute('role','link');d.onclick=go;d.onkeydown=e=>{if(e.key==='Enter')go()}}
+    if(o.k==='i'&&!o.decor){d.classList.add('zoomable');d.title='클릭하여 확대';d.onclick=()=>magnify(o)}
+   }
+   b.append(d);
+ });
+ parent.replaceChildren(b);fitBoard(b,s);return b
+}
+function resize(){
+ if(!stage.clientWidth||!stage.clientHeight)return;
+ scale=Math.min(stage.clientWidth/1600,stage.clientHeight/900);
+ frame.style.width=scale*1600+'px';frame.style.height=scale*900+'px';
+ if(frame.firstChild)frame.firstChild.style.transform='scale('+scale+')'
+}
+const observe=new ResizeObserver(resize);observe.observe(stage);
+function show(n=pos,animated=true){
+ pos=clamp(n,0,pages.length-1);const s=current();
+ frame.classList.toggle('run',animated&&!locked);
+ draw(frame,s,pos,locked?'work':'view');resize();
+ $('#prev').disabled=!pos;$('#next').disabled=pos===pages.length-1;
+ $('#here').textContent=heading(s);
+ $('#counter').innerHTML='<strong>'+fmt(pos+1)+'</strong><i>/</i>'+fmt(pages.length);
+ $('#meter b').style.width=((pos+1)/pages.length*100)+'%';
+}
+const thumbSizer=new ResizeObserver(entries=>{for(const {target:t,contentRect:r} of entries)if(t.firstChild)t.firstChild.style.transform='scale('+r.width/1600+')'});
+function thumb(host,j,fn){
+ const t=el('button','tile'+(j===pos?' active':'')),box=el('div','mini'),label=el('label');
+ label.append(el('b','',fmt(j+1)),document.createTextNode(heading(pages[j])));
+ t.title=heading(pages[j]);t.append(box,label);t.onclick=fn;host.append(t);thumbSizer.observe(box);return t
+}
+const thumbLoader=new IntersectionObserver(entries=>{for(const {target:t,isIntersecting:yes} of entries)if(yes&&t.isConnected&&!t.firstChild){
+ const j=+t.dataset.index;if(!pages[j])continue;
+ const b=draw(t,pages[j],j,'thumb');b.style.transform='scale('+t.clientWidth/1600+')';thumbLoader.unobserve(t)
+}},{rootMargin:'420px'});
+function scheduleThumb(t,j){const box=$('.mini',t);box.dataset.index=j;thumbLoader.observe(box)}
+function clearTiles(host){all('.mini',host).forEach(t=>{thumbSizer.unobserve(t);thumbLoader.unobserve(t)});host.replaceChildren()}
+function list(){
+ const tiles=$('#tiles');clearTiles(tiles);pane.hidden=false;$('#find').value='';
+ pages.forEach((s,j)=>{const t=thumb(tiles,j,()=>{closeList();show(j)});scheduleThumb(t,j)});
+ $('.active',tiles)?.scrollIntoView({block:'center'});$('#find').focus({preventScroll:true})
+}
+function closeList(){pane.hidden=true;clearTiles($('#tiles'))}
+$('#find').oninput=e=>{
+ const q=e.target.value.toLowerCase().replace(/\s/g,'');
+ all('.tile',$('#tiles')).forEach((t,j)=>{t.hidden=!!q&&+q!==j+1&&!(heading(pages[j])+pages[j].items.map(o=>o.t||'').join(' ')).toLowerCase().replace(/\s/g,'').includes(q)});
+ $('#tiles').scrollTop=0
+};
+$('#find').onkeydown=e=>{if(e.key==='Enter')$('#tiles .tile:not([hidden])')?.click()};
+let zs=1,zx=0,zy=0,drag=null;
+const zi=$('img',zoom);
+function zoomMove(f){zs=clamp(f,1,6);if(zs===1)zx=zy=0;zi.style.transform='translate('+zx+'px,'+zy+'px) scale('+zs+')'}
+function magnify(o){
+ zi.src=assets[o.src];zi.alt=o.alt||heading(current());$('footer span',zoom).textContent=zi.alt;zoom.hidden=false;zoomMove(1);$('#closeZoom').focus()
+}
+function closeZoom(){zoom.hidden=true;zi.removeAttribute('src')}
+$('#closeZoom').onclick=closeZoom;$('#plus').onclick=()=>zoomMove(zs*1.4);$('#minus').onclick=()=>zoomMove(zs/1.4);$('#fit').onclick=()=>zoomMove(1);
+$('.light').onclick=e=>{if(e.target!==zi)closeZoom()};
+zi.onwheel=e=>{e.preventDefault();zoomMove(zs*(e.deltaY>0?.83:1.2))};
+zi.ondblclick=()=>zoomMove(zs===1?2:1);
+zi.onpointerdown=e=>{zi.setPointerCapture(e.pointerId);drag=[e.clientX-zx,e.clientY-zy]};
+zi.onpointermove=e=>{if(drag&&zs>1){zx=e.clientX-drag[0];zy=e.clientY-drag[1];zoomMove(zs)}};
+zi.onlostpointercapture=()=>drag=null;
+let hideTimer,full=false;
+function wake(){
+ document.body.classList.add('controls');clearTimeout(hideTimer);
+ hideTimer=setTimeout(()=>{document.body.classList.remove('controls');if(full&&$('#nav').contains(document.activeElement))document.activeElement.blur()},2200)
+}
+function present(on){
+ full=on;document.body.classList.toggle('showing',on);document.activeElement?.blur();
+ $('#play').innerHTML=icon(on?'stop':'play')+'<span>'+(on?'발표 종료':'발표 시작')+'</span>';
+ $('#play').title=on?'발표 종료 (Esc)':'발표 시작 (F)';$('#play').setAttribute('aria-label',on?'발표 종료':'발표 시작');
+ if(on){
+  document.body.classList.remove('controls');
+  document.documentElement.requestFullscreen?.().catch(()=>toast('브라우저 안에서 발표합니다. Esc로 종료합니다.'))
+ }else if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ resize()
+}
+document.addEventListener('fullscreenchange',()=>{
+ if(document.fullscreenElement){
+  // 확대창을 닫은 직후 잠금을 풀면 같은 Esc의 keyup으로 전체화면까지 종료될 수 있다.
+  if(full)navigator.keyboard?.lock?.(['Escape']).catch(()=>{});
+  return
+ }
+ navigator.keyboard?.unlock?.();
+ if(!zoom.hidden)closeZoom();
+ if(full)present(false)
+});
+document.addEventListener('pointermove',e=>{if(full&&(e.clientY>innerHeight-120||document.body.classList.contains('controls')))wake()});
+let start;
+stage.addEventListener('pointerdown',e=>{if(!locked)start=[e.clientX,e.clientY]});
+stage.addEventListener('pointerup',e=>{
+ if(locked||!start)return;
+ const [a,b]=start;start=null;const dx=e.clientX-a,dy=e.clientY-b;
+ if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5){show(pos+(dx<0?1:-1));return}
+ if(e.target.closest('.go,.zoomable'))return;
+ if(full&&e.clientY>innerHeight-90){wake();return}
+ if(full&&Math.abs(dx)<8)show(pos+(e.clientX<innerWidth*.23?-1:1))
+});
+stage.addEventListener('pointercancel',()=>start=null);
+$('#prev').onclick=()=>show(pos-1);$('#next').onclick=()=>show(pos+1);
+$('#counter').onclick=$('#list').onclick=list;$('#closeList').onclick=closeList;$('#play').onclick=()=>present(!full);
+document.addEventListener('keydown',e=>{
+ if(locked||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='Escape'&&(!zoom.hidden||!pane.hidden||full)){
+  e.preventDefault();
+  if(e.repeat)return;
+  if(!zoom.hidden)closeZoom();
+  else if(!pane.hidden)closeList();
+  else present(false);
+  return
+ }
+ if(!zoom.hidden||!pane.hidden)return;
+ if(e.target.tagName==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
+ const k=e.key.toLowerCase();
+ if(['arrowright','arrowdown','pagedown',' '].includes(k))show(pos+1);
+ else if(['arrowleft','arrowup','pageup','backspace'].includes(k))show(pos-1);
+ else if(k==='home')show(0);
+ else if(k==='end')show(pages.length-1);
+ else if(k==='f'||k==='f5')present(!full);
+ else if(k==='g')list();
+ else return;
+ e.preventDefault()
+});
+show(0,false);
+document.fonts.ready.then(()=>{if(frame.firstChild)fitBoard(frame.firstChild,current())});
+</script>
+</body>
+</html>

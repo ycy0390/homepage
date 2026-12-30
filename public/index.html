@@ -74,6 +74,25 @@
         border-color: #075a9a;
       }
 
+      .category-links .company-profile {
+        gap: 8px;
+        background: #075a9a;
+        border-color: #075a9a;
+        color: #fff;
+      }
+
+      .category-links .company-profile:hover,
+      .category-links .company-profile:focus-visible {
+        background: #174e70;
+        border-color: #174e70;
+      }
+
+      @media (min-width: 1024px) {
+        .category-links .company-profile {
+          margin-left: 24px;
+        }
+      }
+
       .product-category {
         margin-top: clamp(32px, 5vw, 64px);
       }
@@ -176,7 +195,7 @@
       <section aria-labelledby="page-title">
         <h1 id="page-title">제품별 상세페이지 리스트</h1>
         <p>상세페이지를 확인할 제품을 선택하세요</p>
-        <nav class="category-links" aria-label="제품 분류 바로가기">
+        <nav class="category-links" aria-label="제품 분류 및 회사소개서 바로가기">
           <a href="#pumps">펌프</a>
           <a href="#pressure-valves">압력제어밸브</a>
           <a href="#flow-valves">유량제어밸브</a>
@@ -184,6 +203,12 @@
           <a href="#check-valves">체크밸브</a>
           <a href="#modular-valves">모듈라밸브</a>
           <a href="#cartridge-valves">카트리지밸브</a>
+          <a class="company-profile" href="./company-profile.html">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+              <path d="M14 3H5v18h14V8zM14 3v5h5M9 12h6M9 16h6" />
+            </svg>
+            회사소개서
+          </a>
         </nav>
 
         <section class="product-category" aria-labelledby="pumps">
